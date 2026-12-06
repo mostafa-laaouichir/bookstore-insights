@@ -1,16 +1,18 @@
 {
-  "pages": 7,
+  "reportPages": 7,
+  "galleryPages": 5,
   "nativeExport": "Power BI Desktop",
   "format": "960 x 540 pt, landscape 16:9",
   "galleryImages": [
     "landing",
     "overview",
-    "domestic-schoolbooks",
     "school-supplies",
     "segments",
-    "sales-team",
-    "publisher-analysis"
+    "sales-team"
   ],
   "data": "synthetic demo",
-  "pdfSha256": "9860ab0622b88e4f1b5b137036e0d4302a3d319dc2ffa59a3723c8e7dc157d71"
+  "pdfSha256": "478c1a290ce350960052a016ba965484e3a54ae3e9ba3836ab3c58c91369d0d7",
+  "wireframe": "original WIREFRAME_660463206579101.png preserved",
+  "overviewCards": "transparent HTML, five rows per card, no scrolling",
+  "detailPageHeaders": "page name and business question; Overview header unchanged"
 }

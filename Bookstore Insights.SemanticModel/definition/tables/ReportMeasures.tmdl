@@ -1706,525 +1706,50 @@ table ReportMeasures
 		lineageTag: 323c2267-39a1-46a2-9ed3-46c65113c2a2
 
 	measure 'Top 5 Clients Visual' =
-			VAR _TotalCA =
-			    [CA 2026]
-			
-			VAR _Base =
-			    ADDCOLUMNS(
-			        SUMMARIZE(
-			            Sales_2026,
-			            Sales_2026[Client]
-			        ),
-			        "_CA",
-			            CALCULATE([CA 2026])
-			    )
-			
-			VAR _Top5 =
-			    TOPN(
-			        5,
-			        _Base,
-			        [_CA],
-			        DESC
-			    )
-			
-			VAR _Final =
-			    ADDCOLUMNS(
-			        _Top5,
-			
-			        "_Pct",
-			            ROUND(
-			                DIVIDE(
-			                    [_CA],
-			                    _TotalCA,
-			                    0
-			                ) * 100,
-			                1
-			            ),
-			
-			        -- Scaled relative to Total CA instead of Top Client Max
-			        "_PctCSS",
-			            SUBSTITUTE(
-			                FORMAT(
-			                    DIVIDE(
-			                        [_CA],
-			                        _TotalCA,
-			                        0
-			                    ) * 100,
-			                    "0.0"
-			                , "en-US"),
-			                ",",
-			                "."
-			            ),
-			
-			        "_CAFR",
-			            IF(
-			                [_CA] >= 1000000,
-			
-			                SUBSTITUTE(
-			                    FORMAT(
-			                        DIVIDE(
-			                            [_CA],
-			                            1000000,
-			                            0
-			                        ),
-			                        "0.0"
-			                    , "en-US"),
-			                    ",",
-			                    "."
-			                ) & "M",
-			
-			                SUBSTITUTE(
-			                    FORMAT(
-			                        [_CA],
-			                        "#,0"
-			                    , "en-US"),
-			                    ",",
-			                    " "
-			                )
-			            )
-			    )
-			
-			VAR _TotalFR =
-			    IF(
-			        _TotalCA >= 1000000,
-			
-			        SUBSTITUTE(
-			            FORMAT(
-			                DIVIDE(
-			                    _TotalCA,
-			                    1000000,
-			                    0
-			                ),
-			                "0.0"
-			            , "en-US"),
-			            ",",
-			            "."
-			        ) & "M",
-			
-			        SUBSTITUTE(
-			            FORMAT(
-			                _TotalCA,
-			                "#,0"
-			            , "en-US"),
-			            ",",
-			            " "
-			        )
-			    )
-			
-			VAR _Rows =
-			    CONCATENATEX(
-			        _Final,
-			
-			        "<div class='tp-row'>
-			
-			            <div class='tp-top'>
-			
-			                <span class='tp-name'>" &
-			                    [Client] &
-			                "</span>
-			
-			                <span class='tp-pct'>" &
-			                    FORMAT(
-			                        [_Pct],
-			                        "0.0"
-			                    , "en-US") &
-			                    "%</span>
-			
-			            </div>
-			
-			            <div class='tp-track'>
-			
-			                <div class='tp-fill'
-			                     style='--bar-width:" &
-			                        [_PctCSS] &
-			                     "%; width:" &
-			                        [_PctCSS] &
-			                     "%'>
-			                </div>
-			
-			            </div>
-			
-			            <div class='tp-num'>" &
-			                [_CAFR] &
-			                " of " &
-			                _TotalFR &
-			            "</div>
-			
-			        </div>",
-			
-			        "",
-			        [_CA],
-			        DESC
-			    )
-			
-			RETURN
-			"<style>
-			
-			.tp{
-			    font-family:'Segoe UI', Calibri, sans-serif;
-			    padding:5px 5px 0px 5px;
-			    width:100%;
-			    height:100%;
-			    background:transparent;
-			    box-sizing:border-box;
-			    display:flex;
-			    flex-direction:column;
-			    justify-content:space-between;
-			    overflow:hidden;
-			}
-			
-			.tp-t{
-			    font-size:12px;
-			    font-weight:700;
-			    color:#252B33;
-			    margin-bottom:0px !important;
-			    line-height:1.0;
-			}
-			
-			.tp-sub{
-			    font-size:10px;
-			    font-style:italic;
-			    color:#605E5C;
-			    margin-top:5px;
-			    margin-bottom:6px;
-			    line-height:1.1;
-			}
-			
-			.tp-row{
-			    margin-bottom:2px;
-			}
-			
-			.tp-top{
-			    display:flex;
-			    align-items:center;
-			    justify-content:space-between;
-			    margin-bottom:4px;
-			}
-			
-			.tp-name{
-			    font-size:7.5px;
-			    font-weight:700;
-			    color:#252B33;
-			    max-width:80%;
-			    overflow:hidden;
-			    text-overflow:ellipsis;
-			    white-space:nowrap;
-			}
-			
-			.tp-pct{
-			    font-size:7px;
-			    font-weight:700;
-			    color:#45A9A9;
-			}
-			
-			.tp-track{
-			    width:100%;
-			    height:5px;
-			    background:#F3F4F6;
-			    border-radius:2px;
-			    overflow:hidden;
-			}
-			
-			.tp-fill{
-			    height:100%;
-			    border-radius:2px;
-			    background:linear-gradient(90deg, #313847, #45A9A9);
-			    position:relative;
-			    overflow:hidden;
-			    animation:tp-grow 1.05s cubic-bezier(0.4, 1.01, 1, 1) both;
-			}
-			
-			.tp-fill::after{
-			    content:'';
-			    position:absolute;
-			    top:0;
-			    bottom:0;
-			    width:45%;
-			    left:-55%;
-			    background:linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,0.75), rgba(255,255,255,0));
-			    animation:tp-shine 3.4s cubic-bezier(0.4, 1.01, 1, 1) infinite;
-			}
-			
-			@keyframes tp-grow{
-			    0%{ width:0%; }
-			    100%{ width:var(--bar-width); }
-			}
-			
-			@keyframes tp-shine{
-			    0%{ left:-55%; opacity:0; }
-			    35%{ opacity:1; }
-			    55%{ left:110%; opacity:0; }
-			    100%{ left:110%; opacity:0; }
-			}
-			
-			.tp-num{
-			    font-size:6px;
-			    color:#8895A7;
-			    margin-top:3px;
-			}
-			
-			</style>
-			
-			<div class='tp'>
-			
-			    <div>
-			        <div class='tp-t'>
-			            Top 5 customers
-			        </div>
-			
-			        <div class='tp-sub'>
-			            Which customers contribute the most revenue?
-			        </div>
-			    </div>
-			
-			" &
-			    _Rows &
-			"
-			
-			</div>"
+			VAR _Total = [CA 2026]
+			VAR _Base = ADDCOLUMNS(VALUES(Sales_2026[Client]), "__Label", Sales_2026[Client], "__Revenue", CALCULATE([CA 2026]))
+			VAR _Top = TOPN(5, FILTER(_Base, [__Revenue] > 0), [__Revenue], DESC, Sales_2026[Client], ASC)
+			VAR _Rows = CONCATENATEX(_Top,
+			    VAR _Raw = COALESCE([__Label], "Unassigned")
+			    VAR _Label = SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(_Raw, "&", "&amp;"), "<", "&lt;"), ">", "&gt;")
+			    VAR _Attr = SUBSTITUTE(SUBSTITUTE(_Label, "'", "&#39;"), """", "&quot;")
+			    VAR _Amount = [__Revenue]
+			    VAR _Share = DIVIDE(_Amount, _Total, 0)
+			    VAR _Value = IF(ABS(_Amount) >= 1000000, FORMAT(_Amount / 1000000, "0.0", "en-US") & "M", FORMAT(_Amount, "#,##0", "en-US"))
+			    RETURN "<div class='pc-row'><div class='pc-top'><div class='pc-label'><span title='" & _Attr & "'>" & _Label & "</span>" & "</div><span class='pc-value'>" & _Value & " MAD</span></div><div class='pc-meta'><span class='pc-share'>" & FORMAT(_Share, "0.0%", "en-US") & " of revenue</span><span>" & "" & "</span></div><div class='pc-track'><i class='pc-fill' style='width:" & FORMAT(MIN(100, MAX(0, _Share * 100)), "0.0", "en-US") & "%'></i></div></div>", "", [__Revenue], DESC, Sales_2026[Client], ASC)
+			RETURN [Overview card styles] & "<div class='pc'><div class='pc-head'><div class='pc-title'>Top 5 customers</div><div class='pc-sub'>Which customers contribute the most revenue?</div></div><div class='pc-rows'>" & _Rows & "</div></div>"
 		displayFolder: 90 - HTML visuals
 		lineageTag: e2077b74-9ead-45c3-a7d4-d382808d7eb5
 
 	measure 'Top 5 Titres Visual' =
 			VAR _Total = [CA 2026]
-			VAR _Base = ADDCOLUMNS(
-			    VALUES(Sales_2026[Titre]),
-			    "__Label", CALCULATE(MAX(Sales_2026[Product label (English)])),
-			    "__Revenue", CALCULATE([CA 2026])
-			)
+			VAR _Base = ADDCOLUMNS(VALUES(Sales_2026[Titre]), "__Label", CALCULATE(MAX(Sales_2026[Product label (English)])), "__Revenue", CALCULATE([CA 2026]))
 			VAR _Top = TOPN(5, FILTER(_Base, [__Revenue] > 0), [__Revenue], DESC, Sales_2026[Titre], ASC)
 			VAR _Rows = CONCATENATEX(_Top,
-			    VAR _Label = SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(COALESCE([__Label], "Unknown product"), "&", "&amp;"), "<", "&lt;"), ">", "&gt;")
+			    VAR _Raw = COALESCE([__Label], "Unassigned")
+			    VAR _Label = SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(_Raw, "&", "&amp;"), "<", "&lt;"), ">", "&gt;")
+			    VAR _Attr = SUBSTITUTE(SUBSTITUTE(_Label, "'", "&#39;"), """", "&quot;")
 			    VAR _Amount = [__Revenue]
 			    VAR _Share = DIVIDE(_Amount, _Total, 0)
 			    VAR _Value = IF(ABS(_Amount) >= 1000000, FORMAT(_Amount / 1000000, "0.0", "en-US") & "M", FORMAT(_Amount, "#,##0", "en-US"))
-			    RETURN "<div class='bp-row'><div class='bp-top'><b>" & _Label & "</b><span>" & FORMAT(_Share, "0.0%", "en-US") & "</span></div><div class='bp-track'><i style='width:" & FORMAT(MIN(100, MAX(0, _Share * 100)), "0.0", "en-US") & "%'></i></div><small>" & _Value & " MAD</small></div>",
-			    "", [__Revenue], DESC
-			)
-			RETURN
-			"<style>html,body{margin:0;padding:0;overflow:hidden}#htmlViewer,#htmlContent{margin:0;padding:0;overflow:hidden}.bp{font-family:'Segoe UI',Calibri,Arial,sans-serif;background:white;padding:8px 10px;box-sizing:border-box;height:100%;overflow:hidden;color:#313847}.bp .bp-title{font-size:12px;line-height:1.1;margin:0 0 3px;font-weight:700}.bp .bp-sub{font-size:9.5px;line-height:1.1;color:#605e5c;font-style:italic;margin:0 0 6px}.bp-row{margin:0 0 6px}.bp-top{display:flex;justify-content:space-between;gap:8px;font-size:7.5px;line-height:1.05;margin-bottom:3px}.bp-top b{font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bp-top span{color:#35989a;font-weight:650}.bp-track{height:4px;background:#edf0f3;border-radius:3px;overflow:hidden}.bp-track i{height:100%;display:block;background:linear-gradient(90deg,#313847,#45a9a9);border-radius:3px;min-width:2px;animation:bp-fill .7s ease-out}.bp small{display:block;font-size:6px;line-height:1.1;color:#82909c;margin-top:2px}@keyframes bp-fill{from{opacity:.3;transform:translateX(-5px)}to{opacity:1;transform:translateX(0)}}</style><div class='bp'><div class='bp-title'>Top 5 products</div><div class='bp-sub'>Which products generate the most revenue?</div>" & _Rows & "</div>"
+			    RETURN "<div class='pc-row'><div class='pc-top'><div class='pc-label'><span title='" & _Attr & "'>" & _Label & "</span>" & "</div><span class='pc-value'>" & _Value & " MAD</span></div><div class='pc-meta'><span class='pc-share'>" & FORMAT(_Share, "0.0%", "en-US") & " of revenue</span><span>" & "" & "</span></div><div class='pc-track'><i class='pc-fill' style='width:" & FORMAT(MIN(100, MAX(0, _Share * 100)), "0.0", "en-US") & "%'></i></div></div>", "", [__Revenue], DESC, Sales_2026[Titre], ASC)
+			RETURN [Overview card styles] & "<div class='pc'><div class='pc-head'><div class='pc-title'>Top 5 products</div><div class='pc-sub'>Which products contribute the most revenue?</div></div><div class='pc-rows'>" & _Rows & "</div></div>"
 		displayFolder: 90 - HTML visuals
 		lineageTag: dad39f2a-54a3-4e42-ae5f-b74e0d8c38fc
 
-	measure 'Top Factures Visual' = ```
-			VAR _Base =
-			    ADDCOLUMNS(
-			        SUMMARIZE(
-			            Sales_2026,
-			            Sales_2026[Numéro],
-			            Sales_2026[Date]
-			        ),
-			        "_CA", CALCULATE([CA 2026]),
-			        "_QV", CALCULATE([QV 26])
-			    )
-			
-			VAR _Top5CA =
-			    TOPN(
-			        6,
-			        _Base,
-			        [_CA],
-			        DESC
-			    )
-			
-			VAR _Final =
-			    ADDCOLUMNS(
-			        _Top5CA,
-			
-			        "_CAFR",
-			            IF(
-			                [_CA] >= 1000000,
-			                SUBSTITUTE(FORMAT(DIVIDE([_CA], 1000000, 0), "0.0", "en-US"), ",", ".") & "M",
-			                SUBSTITUTE(FORMAT([_CA], "#,0", "en-US"), ",", " ")
-			            ),
-			
-			        "_QVFR",
-			            SUBSTITUTE(FORMAT([_QV], "#,0", "en-US"), ",", " ")
-			    )
-			
-			VAR _Rows =
-			    CONCATENATEX(
-			        _Final,
-			        VAR _Num = [Numéro]
-			        VAR _NumAttr = SUBSTITUTE(_Num, "'", "&#39;")
-			        RETURN
-			
-			        "<div class='inv-card'>
-			
-			            <div class='inv-left'>
-			                <div class='inv-num' title='Invoice number'>" & _Num & "</div>
-			                <button class='inv-copy'
-						                        title='Copy invoice number'
-						                        aria-label='Copy invoice number'
-						                        data-num='" & _NumAttr & "'
-						                        onclick=""event.stopPropagation();var v=this.getAttribute('data-num');var b=this;function ok(){var fb=b.parentNode.querySelector('.copy-feedback');b.classList.add('copied');b.setAttribute('title','Number copied: '+v);if(fb){fb.classList.add('show');}setTimeout(function(){b.classList.remove('copied');b.setAttribute('title','Copy invoice number');if(fb){fb.classList.remove('show');}},1400);}function legacy(){var t=document.createElement('textarea');t.value=v;t.style.position='fixed';t.style.left='-9999px';document.body.appendChild(t);t.focus();t.select();try{document.execCommand('copy');ok();}catch(e){}document.body.removeChild(t);}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(ok).catch(legacy);}else{legacy();}"">
-						                    <span class='copy-icon' aria-hidden='true'></span>
-						                </button>
-									                <span class='copy-feedback'>Number copied</span>
-			            </div>
-			
-			            <div class='inv-badge'>" & [_QVFR] & " units</div>
-			
-			            <div class='inv-right'>" & [_CAFR] & " DH</div>
-			
-			        </div>",
-			
-			        "",
-			        [_CA],
-			        DESC
-			    )
-			
-			RETURN
-			"<style>html,body{margin:0;padding:0;overflow:hidden}#htmlContent,#htmlViewer{margin:0;padding:0;overflow:hidden}
-			
-			.inv-container{
-			    font-family:'Segoe UI', Calibri, sans-serif;
-			    padding:6px;
-			    width:100%;
-			    height:100%;
-			    box-sizing:border-box;
-			    overflow-y:hidden; /* Le scroll global de la carte */
-			    position:relative;
-			}
-			
-			.inv-header{
-			    position:sticky; /* Fixe l'en-tête en haut */
-			    top:-6px; /* S'aligne parfaitement avec le padding haut */
-			    background:#FFFFFF; /* Fond blanc opaque pour masquer les cartes qui défilent derrière */
-			    z-index:10;
-			    padding-bottom:6px;
-			    margin-bottom:6px;
-			}
-			
-			.inv-title{
-			    font-size:12px;
-			    font-weight:700;
-			    color:#252B33;
-			    line-height:1.0;
-			}
-			
-			.inv-sub{
-			    font-size:9.5px;
-			    font-style:italic;
-			    color:#605E5C;
-			    margin-top:3px;
-			}
-			
-			.inv-card{
-			    display:flex;
-			    align-items:center;
-			    justify-content:space-between;
-			    padding:2px 8px;
-			    margin-bottom:4px;
-			    background:#F8F9FA;
-			    border-left:3px solid #45A9A9;
-			    border-radius:4px;
-			    box-shadow: 0px 1px 2px rgba(0,0,0,0.04);
-			}
-			
-			.inv-left{
-			    display:flex;
-			    align-items:center;
-			    gap:5px;
-			}
-			
-			
-			
-			.inv-num{
-			    font-size:8.5px;
-			    font-weight:700;
-			    color:#313847;
-			    user-select:text;
-			}
-			
-			.inv-copy{
-						    position:relative;
-						    border:0;
-						    background:#E6F4F4;
-						    color:#268A8A;
-						    width:14px;
-						    height:14px;
-						    border-radius:4px;
-						    padding:0;
-						    cursor:pointer;
-						    display:inline-flex;
-						    align-items:center;
-						    justify-content:center;
-						    transition:all 0.18s ease;
-						}
-						.copy-icon,
-						.copy-icon::before{
-						    width:6px;
-						    height:8px;
-						    border:1.5px solid currentColor;
-						    border-radius:2px;
-						    box-sizing:border-box;
-						    display:block;
-						}
-						.copy-icon{
-						    position:relative;
-						    transform:translate(1px,-1px);
-						}
-						.copy-icon::before{
-						    content:'';
-						    position:absolute;
-						    left:-4px;
-						    top:3px;
-						    background:#E6F4F4;
-						}
-						.inv-copy:hover,
-						.inv-copy.copied{
-						    background:#45A9A9;
-						    color:#FFFFFF;
-						}
-						.inv-copy:hover .copy-icon::before,
-						.inv-copy.copied .copy-icon::before{
-						    background:#45A9A9;
-						}
-			
-						.copy-feedback{
-						    opacity:0;
-						    transform:translateX(-2px);
-						    transition:all 0.18s ease;
-						    color:#268A8A;
-						    font-size:7px;
-						    font-weight:700;
-						    white-space:nowrap;
-						}
-						.copy-feedback.show{
-						    opacity:1;
-						    transform:translateX(0);
-						}
-						
-						.inv-badge{
-			    font-size:7.5px;
-			    font-weight:600;
-			    color:#45A9A9;
-			    background:#E6F4F4;
-			    padding:2px 6px;
-			    border-radius:10px;
-			}
-			
-			.inv-right{
-			    font-size:8.5px;
-			    font-weight:700;
-			    color:#252B33;
-			}
-			
-			</style>
-			
-			<div class='inv-container'>
-			
-			    <div class='inv-header'>
-			        <div class='inv-title'>Key invoices</div>
-			        <div class='inv-sub'>Which invoices contribute the most revenue?</div>
-			    </div>
-			
-			" &
-			    _Rows &
-			"
-			
-			</div>"
-			```
+	measure 'Top Factures Visual' =
+			VAR _Total = [CA 2026]
+			VAR _Base = ADDCOLUMNS(SUMMARIZE(Sales_2026, Sales_2026[Numéro], Sales_2026[Date]), "__Label", Sales_2026[Numéro], "__Revenue", CALCULATE([CA 2026]), "__Units", CALCULATE([QV 26]))
+			VAR _Top = TOPN(5, FILTER(_Base, [__Revenue] > 0), [__Revenue], DESC, Sales_2026[Numéro], ASC, Sales_2026[Date], ASC)
+			VAR _Rows = CONCATENATEX(_Top,
+			    VAR _Raw = COALESCE([__Label], "Unassigned")
+			    VAR _Label = SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(_Raw, "&", "&amp;"), "<", "&lt;"), ">", "&gt;")
+			    VAR _Attr = SUBSTITUTE(SUBSTITUTE(_Label, "'", "&#39;"), """", "&quot;")
+			    VAR _Amount = [__Revenue]
+			    VAR _Share = DIVIDE(_Amount, _Total, 0)
+			    VAR _Value = IF(ABS(_Amount) >= 1000000, FORMAT(_Amount / 1000000, "0.0", "en-US") & "M", FORMAT(_Amount, "#,##0", "en-US"))
+			    RETURN "<div class='pc-row'><div class='pc-top'><div class='pc-label'><span title='" & _Attr & "'>" & _Label & "</span>" & "<button class='pc-copy' aria-label='Copy invoice number' data-value='" & _Attr & "' onclick=""var b=this,v=b.getAttribute('data-value');function ok(){b.classList.add('copied');b.setAttribute('aria-label','Invoice number copied');setTimeout(function(){b.classList.remove('copied');b.setAttribute('aria-label','Copy invoice number');},1200)}function legacy(){var t=document.createElement('textarea');t.value=v;document.body.appendChild(t);t.select();try{document.execCommand('copy');ok()}catch(e){}document.body.removeChild(t)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(ok).catch(legacy)}else{legacy()}""><i aria-hidden='true'></i></button>" & "</div><span class='pc-value'>" & _Value & " MAD</span></div><div class='pc-meta'><span class='pc-share'>" & FORMAT(_Share, "0.0%", "en-US") & " of revenue</span><span>" & FORMAT([__Units], "#,##0", "en-US") & " units" & "</span></div><div class='pc-track'><i class='pc-fill' style='width:" & FORMAT(MIN(100, MAX(0, _Share * 100)), "0.0", "en-US") & "%'></i></div></div>", "", [__Revenue], DESC, Sales_2026[Numéro], ASC, Sales_2026[Date], ASC)
+			RETURN [Overview card styles] & "<div class='pc'><div class='pc-head'><div class='pc-title'>Key invoices</div><div class='pc-sub'>Which invoices contribute the most revenue?</div></div><div class='pc-rows'>" & _Rows & "</div></div>"
 		displayFolder: 90 - HTML visuals
 		lineageTag: c9d4f8d1-ab56-4fd4-9233-bbe3225dfc26
 
@@ -2414,22 +1939,17 @@ table ReportMeasures
 
 	measure 'Top 5 Titres Visual 1' =
 			VAR _Total = [CA 2026]
-			VAR _Base = ADDCOLUMNS(
-			    VALUES(Sales_2026[Titre]),
-			    "__Label", CALCULATE(MAX(Sales_2026[Product label (English)])),
-			    "__Revenue", CALCULATE([CA 2026])
-			)
+			VAR _Base = ADDCOLUMNS(VALUES(Sales_2026[Titre]), "__Label", CALCULATE(MAX(Sales_2026[Product label (English)])), "__Revenue", CALCULATE([CA 2026]))
 			VAR _Top = TOPN(5, FILTER(_Base, [__Revenue] > 0), [__Revenue], DESC, Sales_2026[Titre], ASC)
 			VAR _Rows = CONCATENATEX(_Top,
-			    VAR _Label = SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(COALESCE([__Label], "Unknown product"), "&", "&amp;"), "<", "&lt;"), ">", "&gt;")
+			    VAR _Raw = COALESCE([__Label], "Unassigned")
+			    VAR _Label = SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(_Raw, "&", "&amp;"), "<", "&lt;"), ">", "&gt;")
+			    VAR _Attr = SUBSTITUTE(SUBSTITUTE(_Label, "'", "&#39;"), """", "&quot;")
 			    VAR _Amount = [__Revenue]
 			    VAR _Share = DIVIDE(_Amount, _Total, 0)
 			    VAR _Value = IF(ABS(_Amount) >= 1000000, FORMAT(_Amount / 1000000, "0.0", "en-US") & "M", FORMAT(_Amount, "#,##0", "en-US"))
-			    RETURN "<div class='bp-row'><div class='bp-top'><b>" & _Label & "</b><span>" & FORMAT(_Share, "0.0%", "en-US") & "</span></div><div class='bp-track'><i style='width:" & FORMAT(MIN(100, MAX(0, _Share * 100)), "0.0", "en-US") & "%'></i></div><small>" & _Value & " MAD</small></div>",
-			    "", [__Revenue], DESC
-			)
-			RETURN
-			"<style>html,body{margin:0;padding:0;overflow:hidden}#htmlViewer,#htmlContent{margin:0;padding:0;overflow:hidden}.bp{font-family:'Segoe UI',Calibri,Arial,sans-serif;background:white;padding:8px 10px;box-sizing:border-box;height:100%;overflow:hidden;color:#313847}.bp .bp-title{font-size:12px;line-height:1.1;margin:0 0 3px;font-weight:700}.bp .bp-sub{font-size:9.5px;line-height:1.1;color:#605e5c;font-style:italic;margin:0 0 6px}.bp-row{margin:0 0 6px}.bp-top{display:flex;justify-content:space-between;gap:8px;font-size:7.5px;line-height:1.05;margin-bottom:3px}.bp-top b{font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bp-top span{color:#35989a;font-weight:650}.bp-track{height:4px;background:#edf0f3;border-radius:3px;overflow:hidden}.bp-track i{height:100%;display:block;background:linear-gradient(90deg,#313847,#45a9a9);border-radius:3px;min-width:2px;animation:bp-fill .7s ease-out}.bp small{display:block;font-size:6px;line-height:1.1;color:#82909c;margin-top:2px}@keyframes bp-fill{from{opacity:.3;transform:translateX(-5px)}to{opacity:1;transform:translateX(0)}}</style><div class='bp'><div class='bp-title'>Top 5 products</div><div class='bp-sub'>Which products generate the most revenue?</div>" & _Rows & "</div>"
+			    RETURN "<div class='pc-row'><div class='pc-top'><div class='pc-label'><span title='" & _Attr & "'>" & _Label & "</span>" & "</div><span class='pc-value'>" & _Value & " MAD</span></div><div class='pc-meta'><span class='pc-share'>" & FORMAT(_Share, "0.0%", "en-US") & " of revenue</span><span>" & "" & "</span></div><div class='pc-track'><i class='pc-fill' style='width:" & FORMAT(MIN(100, MAX(0, _Share * 100)), "0.0", "en-US") & "%'></i></div></div>", "", [__Revenue], DESC, Sales_2026[Titre], ASC)
+			RETURN [Overview card styles] & "<div class='pc'><div class='pc-head'><div class='pc-title'>Top 5 products</div><div class='pc-sub'>Which products contribute the most revenue?</div></div><div class='pc-rows'>" & _Rows & "</div></div>"
 		displayFolder: 90 - HTML visuals
 		lineageTag: 6f5e6f6b-0211-4c21-b9ec-62655d17089c
 
@@ -5519,7 +5039,7 @@ table ReportMeasures
 			
 			VAR DateMax = MAX(Sales_2026[Date])
 			VAR DateMin = MIN(Sales_2026[Date]) -- Utilise la date minimale disponible dans la base
-			VAR Periode = FORMAT(DateMin, "dd mmm yyyy", "en-US") & " — " & FORMAT(DateMax, "dd mmm yyyy", "en-US")
+			VAR Periode = FORMAT(DateMin, "dd mmm yyyy", "en-US") & " - " & FORMAT(DateMax, "dd mmm yyyy", "en-US")
 			
 			RETURN
 			"<style>
@@ -6433,22 +5953,17 @@ table ReportMeasures
 
 	measure 'Top 5 Titres Visual 2' =
 			VAR _Total = [CA 2026]
-			VAR _Base = ADDCOLUMNS(
-			    VALUES(Sales_2026[Titre]),
-			    "__Label", CALCULATE(MAX(Sales_2026[Product label (English)])),
-			    "__Revenue", CALCULATE([CA 2026])
-			)
+			VAR _Base = ADDCOLUMNS(VALUES(Sales_2026[Titre]), "__Label", CALCULATE(MAX(Sales_2026[Product label (English)])), "__Revenue", CALCULATE([CA 2026]))
 			VAR _Top = TOPN(5, FILTER(_Base, [__Revenue] > 0), [__Revenue], DESC, Sales_2026[Titre], ASC)
 			VAR _Rows = CONCATENATEX(_Top,
-			    VAR _Label = SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(COALESCE([__Label], "Unknown product"), "&", "&amp;"), "<", "&lt;"), ">", "&gt;")
+			    VAR _Raw = COALESCE([__Label], "Unassigned")
+			    VAR _Label = SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(_Raw, "&", "&amp;"), "<", "&lt;"), ">", "&gt;")
+			    VAR _Attr = SUBSTITUTE(SUBSTITUTE(_Label, "'", "&#39;"), """", "&quot;")
 			    VAR _Amount = [__Revenue]
 			    VAR _Share = DIVIDE(_Amount, _Total, 0)
 			    VAR _Value = IF(ABS(_Amount) >= 1000000, FORMAT(_Amount / 1000000, "0.0", "en-US") & "M", FORMAT(_Amount, "#,##0", "en-US"))
-			    RETURN "<div class='bp-row'><div class='bp-top'><b>" & _Label & "</b><span>" & FORMAT(_Share, "0.0%", "en-US") & "</span></div><div class='bp-track'><i style='width:" & FORMAT(MIN(100, MAX(0, _Share * 100)), "0.0", "en-US") & "%'></i></div><small>" & _Value & " MAD</small></div>",
-			    "", [__Revenue], DESC
-			)
-			RETURN
-			"<style>html,body{margin:0;padding:0;overflow:hidden}#htmlViewer,#htmlContent{margin:0;padding:0;overflow:hidden}.bp{font-family:'Segoe UI',Calibri,Arial,sans-serif;background:white;padding:8px 10px;box-sizing:border-box;height:100%;overflow:hidden;color:#313847}.bp .bp-title{font-size:12px;line-height:1.1;margin:0 0 3px;font-weight:700}.bp .bp-sub{font-size:9.5px;line-height:1.1;color:#605e5c;font-style:italic;margin:0 0 6px}.bp-row{margin:0 0 6px}.bp-top{display:flex;justify-content:space-between;gap:8px;font-size:7.5px;line-height:1.05;margin-bottom:3px}.bp-top b{font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bp-top span{color:#35989a;font-weight:650}.bp-track{height:4px;background:#edf0f3;border-radius:3px;overflow:hidden}.bp-track i{height:100%;display:block;background:linear-gradient(90deg,#313847,#45a9a9);border-radius:3px;min-width:2px;animation:bp-fill .7s ease-out}.bp small{display:block;font-size:6px;line-height:1.1;color:#82909c;margin-top:2px}@keyframes bp-fill{from{opacity:.3;transform:translateX(-5px)}to{opacity:1;transform:translateX(0)}}</style><div class='bp'><div class='bp-title'>Top 5 products</div><div class='bp-sub'>Which products generate the most revenue?</div>" & _Rows & "</div>"
+			    RETURN "<div class='pc-row'><div class='pc-top'><div class='pc-label'><span title='" & _Attr & "'>" & _Label & "</span>" & "</div><span class='pc-value'>" & _Value & " MAD</span></div><div class='pc-meta'><span class='pc-share'>" & FORMAT(_Share, "0.0%", "en-US") & " of revenue</span><span>" & "" & "</span></div><div class='pc-track'><i class='pc-fill' style='width:" & FORMAT(MIN(100, MAX(0, _Share * 100)), "0.0", "en-US") & "%'></i></div></div>", "", [__Revenue], DESC, Sales_2026[Titre], ASC)
+			RETURN [Overview card styles] & "<div class='pc'><div class='pc-head'><div class='pc-title'>Top 5 products</div><div class='pc-sub'>Which products contribute the most revenue?</div></div><div class='pc-rows'>" & _Rows & "</div></div>"
 		displayFolder: 90 - HTML visuals
 		lineageTag: c69aa476-730b-43e1-a125-43422a5b279f
 
@@ -7135,7 +6650,7 @@ table ReportMeasures
 			</style>
 			<div class='welcome'>
 			 <div class='rail'></div>
-			 <div class='brand'><svg viewBox='0 0 40 40' fill='none' aria-label='Bookstore mark'><path d='M20 10C13 5 7 5 3 7v25c6-2 11-1 17 3 6-4 11-5 17-3V7c-5-2-11-1-17 3Z' stroke='#313847' stroke-width='2'/><path d='M20 10v25M7 10c4-1 7 0 10 2M24 12c4-2 7-2 10-2' stroke='#45A9A9' stroke-width='2'/></svg>Bookstore Insights<small>Sales &amp; inventory intelligence</small></div>
+			 <div class='brand'><svg viewBox='0 0 40 40' fill='none' aria-label='Bookstore mark'><path d='M20 10C13 5 7 5 3 7v25c6-2 11-1 17 3 6-4 11-5 17-3V7c-5-2-11-1-17 3Z' stroke='#313847' stroke-width='2'/><path d='M20 10v25M7 10c4-1 7 0 10 2M24 12c4-2 7-2 10-2' stroke='#45A9A9' stroke-width='2'/></svg>Bookstore Insights<small>Welcome &middot; Sales &amp; inventory intelligence</small></div>
 			 <div class='period'><span class='dot'></span>" &
 			_PeriodText &
 			"</div>
@@ -7175,6 +6690,34 @@ table ReportMeasures
 		formatString: #,##0
 		displayFolder: 10 - Revenue
 		lineageTag: 55cd57d2-f34d-4433-8b92-9273810b2d6c
+
+	measure 'Overview card styles' = "<style>html,body{margin:0;padding:0;overflow:hidden}#htmlContent,#htmlViewer{margin:0;padding:0;overflow:hidden}.pc,.pc *{box-sizing:border-box}.pc{font-family:'Segoe UI',Calibri,Arial,sans-serif;color:#313847;background:transparent;padding:8px 10px;height:202px;overflow:hidden;display:flex;flex-direction:column}.pc-head{height:34px;flex:none}.pc-title{font-size:12px;font-weight:700;line-height:16px;margin:0}.pc-sub{font-size:9.5px;line-height:12px;font-style:italic;color:#605e5c;margin:2px 0 0;white-space:nowrap}.pc-rows{flex:1;min-height:0;display:grid;grid-template-rows:repeat(5,minmax(0,1fr))}.pc-row{min-height:0;padding:1px 0;display:flex;flex-direction:column;justify-content:center;border-radius:3px;transition:background .18s ease}.pc-row:hover{background:#f3f8f8}.pc-top{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:12px;line-height:12px;font-size:9px}.pc-label{display:flex;align-items:center;gap:4px;min-width:0;font-weight:600}.pc-label span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pc-value{font-weight:650;white-space:nowrap;font-variant-numeric:tabular-nums}.pc-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:7.5px;line-height:9px;color:#758292;font-variant-numeric:tabular-nums}.pc-share{color:#318f91}.pc-track{height:2px;background:#f0f2f5;border-radius:2px;overflow:hidden;margin-top:2px}.pc-fill{display:block;height:100%;background:linear-gradient(90deg,#313847,#45a9a9);border-radius:2px}.pc-copy{flex:none;position:relative;display:inline-flex;align-items:center;justify-content:center;width:12px;height:12px;padding:0;background:transparent;border:0;border-radius:3px;color:#318f91;cursor:pointer}.pc-copy:hover,.pc-copy:focus-visible{background:#dff1f1;outline:1px solid #45a9a9}.pc-copy.copied{color:#207d5e}.pc-copy i,.pc-copy i:before{display:block;position:absolute;width:5px;height:7px;border:1px solid currentColor;border-radius:1px}.pc-copy i:before{content:'';left:2px;top:-3px;background:#fff}</style>"
+		displayFolder: 90 - HTML visuals
+		lineageTag: e6efc1d9-1423-48cd-a1ff-cf0abdde8043
+
+	measure 'Header - Overview' = SUBSTITUTE([Header Title Pro 1], ">Bookstore Insights</span>", ">Overview</span>")
+		displayFolder: 90 - HTML visuals
+		lineageTag: 0f22678a-147c-4d31-9c28-92b3ec321503
+
+	measure 'Header - Domestic Schoolbooks' = "<div style=""font-family:'Segoe UI',Calibri,Arial,sans-serif;color:#313847;line-height:1.2;padding:3px 0;background:transparent""><div style='display:flex;align-items:center;gap:8px;white-space:nowrap'><span style='font-size:16px;font-weight:700;letter-spacing:-.4px'>Sales performance</span><span style='font-size:14px;color:#c8c9cc'>|</span><span style='font-size:13px;font-weight:600;color:#5a6270'>Domestic Schoolbooks</span></div><div style='margin-top:4px;font-size:11px;color:#318f91;white-space:nowrap'>Which collections and titles drive schoolbook sales?</div></div>"
+		displayFolder: 90 - HTML visuals
+		lineageTag: 78309243-0334-4e20-b02d-82a45f1c403e
+
+	measure 'Header - School Supplies' = "<div style=""font-family:'Segoe UI',Calibri,Arial,sans-serif;color:#313847;line-height:1.2;padding:3px 0;background:transparent""><div style='display:flex;align-items:center;gap:8px;white-space:nowrap'><span style='font-size:16px;font-weight:700;letter-spacing:-.4px'>Sales performance</span><span style='font-size:14px;color:#c8c9cc'>|</span><span style='font-size:13px;font-weight:600;color:#5a6270'>School Supplies</span></div><div style='margin-top:4px;font-size:11px;color:#318f91;white-space:nowrap'>How are notebook and pen sales meeting demand?</div></div>"
+		displayFolder: 90 - HTML visuals
+		lineageTag: 37646896-a0da-4aeb-8698-7920e6996ea9
+
+	measure 'Header - Segments' = "<div style=""font-family:'Segoe UI',Calibri,Arial,sans-serif;color:#313847;line-height:1.2;padding:3px 0;background:transparent""><div style='display:flex;align-items:center;gap:8px;white-space:nowrap'><span style='font-size:16px;font-weight:700;letter-spacing:-.4px'>Sales performance</span><span style='font-size:14px;color:#c8c9cc'>|</span><span style='font-size:13px;font-weight:600;color:#5a6270'>Segments</span></div><div style='margin-top:4px;font-size:11px;color:#318f91;white-space:nowrap'>Which customer segments drive revenue and growth?</div></div>"
+		displayFolder: 90 - HTML visuals
+		lineageTag: 244e0070-4b66-456a-addd-419fdef44577
+
+	measure 'Header - Sales Team' = "<div style=""font-family:'Segoe UI',Calibri,Arial,sans-serif;color:#313847;line-height:1.2;padding:3px 0;background:transparent""><div style='display:flex;align-items:center;gap:8px;white-space:nowrap'><span style='font-size:16px;font-weight:700;letter-spacing:-.4px'>Sales performance</span><span style='font-size:14px;color:#c8c9cc'>|</span><span style='font-size:13px;font-weight:600;color:#5a6270'>Sales Team</span></div><div style='margin-top:4px;font-size:11px;color:#318f91;white-space:nowrap'>Who is delivering sales against budget?</div></div>"
+		displayFolder: 90 - HTML visuals
+		lineageTag: e2f5c59a-e896-466f-ab2b-5ec14c4a7f56
+
+	measure 'Header - Publisher Analysis' = "<div style=""font-family:'Segoe UI',Calibri,Arial,sans-serif;color:#313847;line-height:1.2;padding:3px 0;background:transparent""><div style='display:flex;align-items:center;gap:8px;white-space:nowrap'><span style='font-size:16px;font-weight:700;letter-spacing:-.4px'>Sales performance</span><span style='font-size:14px;color:#c8c9cc'>|</span><span style='font-size:13px;font-weight:600;color:#5a6270'>Publisher Analysis</span></div><div style='margin-top:4px;font-size:11px;color:#318f91;white-space:nowrap'>How do publisher sales and inventory compare?</div></div>"
+		displayFolder: 90 - HTML visuals
+		lineageTag: 87a93657-3d68-4409-bffc-6964f784351d
 
 	column Column
 		formatString: 0

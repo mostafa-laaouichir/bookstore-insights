@@ -5,7 +5,7 @@
     "x": 183.75,
     "y": 157.98190235690237,
     "z": 8000,
-    "height": 74.44444444444444,
+    "height": 74.444444444444443,
     "width": 142.22222222222223,
     "tabOrder": 8000
   },
@@ -108,6 +108,44 @@
                 "Literal": {
                   "Value": "true"
                 }
+              }
+            },
+            "selfFilter": {
+              "filter": {
+                "Version": 2,
+                "From": [
+                  {
+                    "Name": "v",
+                    "Entity": "Sales_2026",
+                    "Type": 0
+                  }
+                ],
+                "Where": [
+                  {
+                    "Condition": {
+                      "Contains": {
+                        "Left": {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "v"
+                              }
+                            },
+                            "Property": "Code_barres"
+                          }
+                        },
+                        "Right": {
+                          "Literal": {
+                            "Value": "'BK-B84CFB686C11'"
+                          }
+                        }
+                      }
+                    },
+                    "Annotations": {
+                      "PowerBI.MParameterBehavior": 1
+                    }
+                  }
+                ]
               }
             }
           }

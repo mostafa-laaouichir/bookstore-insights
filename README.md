@@ -4,7 +4,7 @@
 
 A Power BI reporting experience for a fictional book distributor. It connects revenue, customer demand, product performance, stock and open orders, with native charts and custom DAX-driven HTML visuals.
 
-**Power BI · Power Query · DAX · HTML/CSS/SVG · Python**
+**Power BI · SQL Server · Power Query · DAX · HTML/CSS/SVG · Python**
 
 [Download the project](https://github.com/mostafa-laaouichir/bookstore-insights/releases/latest) · [Dashboard PDF](docs/Bookstore-Insights-Dashboard.pdf) · [Dashboard gallery](#dashboard-gallery) · [Open the project](#open-the-project)
 
@@ -20,7 +20,7 @@ A sales total does not explain which products drive growth, whether that growth 
 | --- | --- |
 | Reporting period | 1 January - 6 October 2026; comparison bases documented below |
 | Demo scope | 96 products, 160 fictional customer accounts and 7 sales-representative groups |
-| Delivery | Editable Power BI Project, seven-page screenshot gallery and dashboard PDF |
+| Delivery | Editable Power BI Project, five selected dashboard views and complete dashboard PDF |
 | Data generation | Python standard library; reproducible seed **20261206** |
 
 ## Business questions
@@ -36,17 +36,13 @@ A sales total does not explain which products drive growth, whether that growth 
 
 ## Dashboard gallery
 
+Five selected views: Welcome (above), Overview, School Supplies, Segments and Sales Team.
+
 ### Overview
 
 Review revenue, units and customers, compare actuals with budget, and identify leading customers, products and invoices.
 
 ![Overview with budget performance, category mix, top customers, top products and key invoices](docs/overview.png)
-
-### Domestic Schoolbooks
-
-Follow collection and title performance alongside stock and open orders.
-
-![Schoolbook collection matrix with current sales, cumulative sales, stock and open orders](docs/domestic-schoolbooks.png)
 
 ### School Supplies
 
@@ -66,11 +62,23 @@ Review sales-representative contribution and budget attainment across product ca
 
 ![Sales team performance, budget and category detail](docs/sales-team.png)
 
-### Publisher Analysis
+## Data preparation and modeling
 
-Examine product performance, available inventory and outstanding demand across publisher portfolios.
+The original client implementation started with **manual ERP/data-system extracts** for three operational datasets: **Sales_2026, Inventory and OpenOrders**. I used **SQL Server BULK INSERT** to automate loading the extracted files into fact tables, then built SQL views to consolidate data, join reference information with **INNER JOIN**, and apply data-cleaning functions before loading the model into Power BI in **Import mode**.
 
-![Publisher product analysis with sales, inventory and demand detail](docs/publisher-analysis.png)
+The analytical model connects sales, stock and outstanding demand through shared product dimensions, with calendar, customer-segment and sales-representative dimensions supporting comparisons and drill-down. DAX supplies the measures; native charts and custom HTML/CSS/SVG provide the reporting layer.
+
+This repository is the **portable portfolio edition**: independently generated fictional records replace the client extracts. Embedded Import partitions make it refreshable without the original ERP or SQL Server. The included Python generator and validation scripts reproduce the demo; they are separate from the original SQL ingestion workflow.
+
+```mermaid
+flowchart LR
+  A[Manual ERP extracts: Sales, Inventory, OpenOrders] --> B[SQL Server BULK INSERT]
+  B --> C[SQL views: consolidate, clean and join]
+  C --> D[Power BI Import model]
+  D --> E[DAX analysis and report]
+```
+
+The diagram describes the original delivery. No client extracts, production SQL connection or credentials are published.
 
 ## Analytical approach
 
@@ -84,7 +92,7 @@ The default scenario includes seasonality, returns, zero-stock items and unfulfi
 
 ## Validation
 
-The model contains **19 tables, 21 relationships and 119 measures**, including six hidden date-support tables. Loaded Power BI totals were reconciled to independent CSV aggregations.
+The model contains **19 tables, 21 relationships and 126 measures**, including six hidden date-support tables. Loaded Power BI totals were reconciled to independent CSV aggregations.
 
 | Recorded native Power BI check | Default demo result |
 | --- | ---: |

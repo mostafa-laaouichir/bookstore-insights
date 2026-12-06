@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "b00c5700e091a9d1e013",
   "position": {
     "x": 787,
     "y": 547,
-    "width": 216,
+    "z": 5000,
     "height": 105,
-    "z": 95000,
-    "tabOrder": 95000
+    "width": 216,
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "actionButton",
@@ -51,9 +51,6 @@
           }
         },
         {
-          "selector": {
-            "id": "default"
-          },
           "properties": {
             "fillColor": {
               "solid": {
@@ -73,12 +70,12 @@
                 }
               }
             }
+          },
+          "selector": {
+            "id": "default"
           }
         },
         {
-          "selector": {
-            "id": "hover"
-          },
           "properties": {
             "fillColor": {
               "solid": {
@@ -98,14 +95,14 @@
                 }
               }
             }
+          },
+          "selector": {
+            "id": "hover"
           }
         }
       ],
       "shape": [
         {
-          "selector": {
-            "id": "default"
-          },
           "properties": {
             "tileShape": {
               "expr": {
@@ -121,6 +118,9 @@
                 }
               }
             }
+          },
+          "selector": {
+            "id": "default"
           }
         }
       ],
@@ -137,9 +137,6 @@
           }
         },
         {
-          "selector": {
-            "id": "default"
-          },
           "properties": {
             "text": {
               "expr": {
@@ -180,6 +177,9 @@
                 }
               }
             }
+          },
+          "selector": {
+            "id": "default"
           }
         }
       ]

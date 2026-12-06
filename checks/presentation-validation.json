@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "changedExistingMeasures": [
+    "Top 5 Clients Visual",
+    "Top 5 Titres Visual",
+    "Top Factures Visual",
+    "Top 5 Titres Visual 1",
+    "Top 5 Titres Visual 2",
+    "Landing Page HTML"
+  ],
+  "financialMeasuresUnchanged": true,
+  "originalWireframeRestored": true,
+  "transparentHtmlCards": 3,
+  "galleryImages": 5,
+  "pdfPages": 7,
+  "businessQuestionHeaders": 5,
+  "overviewHeaderPreserved": true
+}

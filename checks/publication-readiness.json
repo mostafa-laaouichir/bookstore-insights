@@ -4,6 +4,8 @@
   "originalBusinessTotals": 0,
   "relativeDocumentationLinks": "passed",
   "publicationFiles": 465,
-  "publicationBytes": 8955713,
-  "sourceCacheExcluded": true
+  "publicationBytes": 8401281,
+  "sourceCacheExcluded": true,
+  "originalWireframePreserved": true,
+  "financialMeasuresUnchanged": true
 }

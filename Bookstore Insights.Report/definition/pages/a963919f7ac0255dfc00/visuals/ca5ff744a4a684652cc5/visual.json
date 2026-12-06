@@ -3,10 +3,10 @@
   "name": "ca5ff744a4a684652cc5",
   "position": {
     "x": 142.35294117647058,
-    "y": 9.411764705882353,
+    "y": 9.4117647058823533,
     "z": 3000,
-    "height": 44.70588235294118,
-    "width": 518.2352941176471,
+    "height": 48,
+    "width": 650,
     "tabOrder": 4000
   },
   "visual": {
@@ -23,11 +23,11 @@
                       "Entity": "ReportMeasures"
                     }
                   },
-                  "Property": "Header Title Pro 1"
+                  "Property": "Header - School Supplies"
                 }
               },
-              "queryRef": "ReportMeasures.Header Title Pro 1",
-              "nativeQueryRef": "Header Title Pro 1"
+              "queryRef": "ReportMeasures.Header - School Supplies",
+              "nativeQueryRef": "Header - School Supplies"
             }
           ]
         }
@@ -41,6 +41,19 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stylesheet": [
+        {
+          "properties": {
+            "stylesheet": {
+              "expr": {
+                "Literal": {
+                  "Value": "'html,body,#htmlViewer,#htmlContent{background:transparent!important}#htmlViewer{overflow:hidden!important}#htmlViewer .os-padding,#htmlViewer .os-viewport{overflow:hidden!important}#htmlViewer .os-scrollbar,#htmlViewer .os-scrollbar-corner{display:none!important}#htmlContent{overflow:hidden!important;margin:0;padding:0}.htmlViewerEntry{margin:0;padding:0}'"
                 }
               }
             }
