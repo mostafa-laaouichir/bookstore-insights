@@ -1,0 +1,90 @@
+relationship 743517a6-d359-4750-835c-60d50bcffafc
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OpenOrders.'Date de disponibilité'
+	toColumn: LocalDateTable_780ffb0c-23f3-4f78-9157-6ffd53a501f5.Date
+
+relationship f012bfb4-12d7-4b17-9697-038e3e782ada
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Calendar.Date
+	toColumn: LocalDateTable_84b9bb51-fddb-4bef-ac29-d3b0a6b75c6e.Date
+
+relationship 103a3715-d384-0779-e067-9f53c208e44b
+	fromColumn: Sales_2026.Date
+	toColumn: Calendar.Date
+
+relationship c672b487-ee5c-6fde-c275-1105878d54e1
+	fromColumn: Sales_2025.Date
+	toColumn: Calendar.Date
+
+relationship 5efa64af-1201-fd79-690a-495b6b076da9
+	fromColumn: Budget_2026.Date
+	toColumn: Calendar.Date
+
+relationship 7d3ecf08-4db5-4287-9f03-a4a42e0d236a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Calendar.FinDeMois
+	toColumn: LocalDateTable_4fb55c5b-f6d2-42f5-b4d6-8f141218b2ea.Date
+
+relationship 91f88213-0ae7-4bf3-91da-94711e2589fa
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OpenOrders.'Date Commande'
+	toColumn: LocalDateTable_28fff065-fd92-4a4f-800e-868aae06a5a8.Date
+
+relationship 5769cfae-c190-694a-0ab2-66520d00de25
+	crossFilteringBehavior: bothDirections
+	fromColumn: Sales_2025.Commercial
+	toColumn: SalesRepresentatives.Commercial
+
+relationship 71368f9a-5eff-eb8c-bbf2-c241a5217e9b
+	fromColumn: SalesRepBudget.COMMERCIAL
+	toColumn: SalesRepresentatives.Commercial
+
+relationship 313a6d0f-5ddd-7b81-1550-628d7d1b75d3
+	fromColumn: Sales_2026.Commercial
+	toColumn: SalesRepresentatives.Commercial
+
+relationship c21b1c5e-da65-48c3-8163-1a31ac5766e1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Inventory.'Date d''entrée'
+	toColumn: LocalDateTable_b99e46e5-5e86-4596-978e-d1b4930f8c3a.Date
+
+relationship 79b5340c-ba81-e6a6-a3fe-d441008707f8
+	fromColumn: Sales_2026.Code_barres
+	toColumn: Products.Code-barres
+
+relationship 93032220-4e42-6c71-2086-ab2a2423276b
+	fromColumn: Sales_2025.BARCODE
+	toColumn: Products.Code-barres
+
+relationship 71d31696-2925-e159-2a0e-997501a3da93
+	fromColumn: OpenOrders.Code-barres
+	toColumn: Products.Code-barres
+
+relationship 415d5ec0-8bf8-2bdb-f34f-968538b6f086
+	fromColumn: Inventory.Produit/Code-barres
+	toColumn: Products.Code-barres
+
+relationship bc93406d-dfd8-393b-8ac6-6bda00525da6
+	fromColumn: Sales_2026.'Segment (English)'
+	toColumn: CustomerSegments.Segment
+
+relationship e033305b-f88a-012c-2434-35e8a155296a
+	fromColumn: Sales_2025.'Segment (English)'
+	toColumn: CustomerSegments.Segment
+
+relationship 9f02c5e5-9be5-8a37-4aa6-67acf5ecdf22
+	fromColumn: Sales_2026.Code_barres
+	toColumn: Collections.CodeBarre
+
+relationship 168d290f-06cb-cca8-818e-4cdb569f5638
+	fromColumn: Sales_2025.BARCODE
+	toColumn: Collections.CodeBarre
+
+relationship 733edb92-f420-87bb-5e0c-a7a669ba4180
+	fromColumn: OpenOrders.Code-barres
+	toColumn: Collections.CodeBarre
+
+relationship ecf5ccda-a0e1-1f2f-3117-c3fe92fc81a1
+	fromColumn: Inventory.Produit/Code-barres
+	toColumn: Collections.CodeBarre
+

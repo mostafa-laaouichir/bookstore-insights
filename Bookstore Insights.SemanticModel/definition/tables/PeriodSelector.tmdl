@@ -1,0 +1,46 @@
+table PeriodSelector
+	lineageTag: ad5d70c5-55ef-4fc0-8db6-f1c444d71289
+
+	column Paramètre
+		lineageTag: 6589da58-fb3f-4956-94e6-fd32c53d1406
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Paramètre Commande'
+
+		relatedColumnDetails
+			groupByColumn: 'Paramètre Champs'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Paramètre Champs'
+		lineageTag: 25e97b73-cc34-45f3-8613-26964bc44bba
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Paramètre Commande'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Paramètre Commande'
+		formatString: 0
+		lineageTag: d3389732-f918-4d01-8bfd-84e7ea79b19f
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition PeriodSelector = calculated
+		mode: import
+		source =
+				{
+				    ("Month", NAMEOF('Calendar'[FinDeMois].[Mois]), 1),
+				    ("Quarter", NAMEOF('Calendar'[FinDeMois].[Trimestre]), 2)
+				}
+
+	annotation PBI_Id = 649d25f18eb74291b4cb13b5a8f3d64b
+

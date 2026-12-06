@@ -1,0 +1,15 @@
+Bookstore Insights - component notices
+
+Report design, DAX adaptations, landing illustration and synthetic data generator:
+Mostafa Laaouichir.
+
+Microsoft Power BI Desktop is a separate Microsoft product and is not included.
+The report references the HTML Content custom visual by Daniel Marsh-Patrick
+(visual identifier htmlContent443BE3AD55E043BF878BED274D3A6855).
+The custom visual is retrieved separately through Power BI/AppSource and remains
+subject to its publisher's terms. Its executable package is not bundled here.
+
+Generic icons and report resources are included as part of the report design.
+No employer logos or third-party photographs are included in this project.
+
+All commercial records in the demo are fictional and generated independently.

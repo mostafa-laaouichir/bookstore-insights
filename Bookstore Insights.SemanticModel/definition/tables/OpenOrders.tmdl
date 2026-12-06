@@ -1,0 +1,215 @@
+table OpenOrders
+	lineageTag: 36d56959-6db0-46fb-ad5b-a8dd59ae8b99
+
+	column 'Adresse de destination'
+		dataType: string
+		lineageTag: b959146a-1ae4-48fd-af56-90c3d631eb70
+		summarizeBy: none
+		sourceColumn: Adresse de destination
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Code client'
+		dataType: string
+		lineageTag: 4cf79ff8-4445-481a-bce6-c9ebc53bba70
+		summarizeBy: none
+		sourceColumn: Code client
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Code-barres
+		dataType: string
+		lineageTag: cc93711d-8331-4886-8f33-4aafe8858ba2
+		summarizeBy: none
+		sourceColumn: Code-barres
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date Commande'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: fb3a14a3-a696-4678-9256-534c2c0ef152
+		summarizeBy: none
+		sourceColumn: Date Commande
+
+		variation Variation
+			isDefault
+			relationship: 91f88213-0ae7-4bf3-91da-94711e2589fa
+			defaultHierarchy: LocalDateTable_28fff065-fd92-4a4f-800e-868aae06a5a8.'Hiérarchie de dates'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date de disponibilité'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 18a4af5c-04ff-4061-9bb5-e3b63d201d7e
+		summarizeBy: none
+		sourceColumn: Date de disponibilité
+
+		variation Variation
+			isDefault
+			relationship: 743517a6-d359-4750-835c-60d50bcffafc
+			defaultHierarchy: LocalDateTable_780ffb0c-23f3-4f78-9157-6ffd53a501f5.'Hiérarchie de dates'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Demande
+		dataType: double
+		lineageTag: 18f7c120-9a06-4979-9fbf-d5d4aaae318a
+		summarizeBy: sum
+		sourceColumn: Demande
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Département
+		dataType: string
+		lineageTag: e3ec65e1-25de-4b63-8761-cfe9419d256f
+		summarizeBy: none
+		sourceColumn: Département
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Editeur
+		dataType: string
+		lineageTag: 82a9fca7-17e3-4c03-8052-de19eb530981
+		summarizeBy: none
+		sourceColumn: Editeur
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'En Stock'
+		dataType: double
+		lineageTag: 9b44ac89-bd11-47c8-8a70-0c8aea1a627d
+		summarizeBy: sum
+		sourceColumn: En Stock
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Prix de vente'
+		dataType: double
+		lineageTag: 95b94689-d34d-4dcf-abc7-73c35e692857
+		summarizeBy: sum
+		sourceColumn: Prix de vente
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Quantité
+		dataType: double
+		lineageTag: 33215eb1-c7df-449f-8352-b929a1d212cc
+		summarizeBy: sum
+		sourceColumn: Quantité
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Réservé par'
+		dataType: string
+		lineageTag: 52e7cdab-41da-43f3-a7af-f9919e8c6c7a
+		summarizeBy: none
+		sourceColumn: Réservé par
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Transfert
+		dataType: string
+		lineageTag: c562e008-2607-4930-a676-7176bd5017e4
+		summarizeBy: none
+		sourceColumn: Transfert
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Valeur
+		dataType: double
+		lineageTag: 103b8144-ec9f-4c9e-8017-01de8e8ab4f6
+		summarizeBy: sum
+		sourceColumn: Valeur
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Collection
+		dataType: string
+		lineageTag: dd422584-3d58-4441-a05e-55f03d1df70e
+		summarizeBy: none
+		sourceColumn: Collection
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Statut
+		dataType: string
+		lineageTag: f419cd87-6a9b-4fd9-a694-66454e02b2f5
+		summarizeBy: none
+		sourceColumn: Statut
+
+		annotation SummarizationSetBy = Automatic
+
+	column Statut_Source
+		dataType: string
+		lineageTag: da1a4f8d-7af4-4235-9aaf-3fade56d3c30
+		summarizeBy: none
+		sourceColumn: Statut_Source
+
+		annotation SummarizationSetBy = Automatic
+
+	column Statut_Code
+		dataType: string
+		lineageTag: 4d36e135-d871-4bd7-a9f6-2c953bb19512
+		summarizeBy: none
+		sourceColumn: Statut_Code
+
+		annotation SummarizationSetBy = Automatic
+
+	partition OpenOrders = m
+		mode: import
+		source =
+				let
+				    Payload = Text.Combine({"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"}),
+				    Rows = Json.Document(Binary.Decompress(Binary.FromText(Payload, BinaryEncoding.Base64), Compression.Deflate)),
+				    Source = Table.FromRows(Rows, {"Adresse de destination", "Code client", "Code-barres", "Date Commande", "Date de disponibilité", "Demande", "Département", "Editeur", "En Stock", "Prix de vente", "Quantité", "Réservé par", "Transfert", "Valeur", "Collection", "Statut", "Statut_Source", "Statut_Code"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"Adresse de destination", type text}, {"Code client", type text}, {"Code-barres", type text}, {"Date Commande", type datetime}, {"Date de disponibilité", type datetime}, {"Demande", type number}, {"Département", type text}, {"Editeur", type text}, {"En Stock", type number}, {"Prix de vente", type number}, {"Quantité", type number}, {"Réservé par", type text}, {"Transfert", type text}, {"Valeur", type number}, {"Collection", type text}, {"Statut", type text}, {"Statut_Source", type text}, {"Statut_Code", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Exception
+
+	annotation PBI_NavigationStepName = Navigation
+

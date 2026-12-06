@@ -1,0 +1,866 @@
+[
+  {
+    "Barcode": "BK-DEMO-0001",
+    "Product": "Studio Arts - Level 1",
+    "Collection": "Studio Arts",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 72,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0002",
+    "Product": "Studio Arts - Level 2",
+    "Collection": "Studio Arts",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 87,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0003",
+    "Product": "Studio Arts - Level 3",
+    "Collection": "Studio Arts",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 38,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0004",
+    "Product": "Studio Arts - Level 4",
+    "Collection": "Studio Arts",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 82,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0005",
+    "Product": "Letter Trails - Level 1",
+    "Collection": "Letter Trails",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 51,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0006",
+    "Product": "Letter Trails - Level 2",
+    "Collection": "Letter Trails",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 75,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0007",
+    "Product": "Letter Trails - Level 3",
+    "Collection": "Letter Trails",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 89,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0008",
+    "Product": "Letter Trails - Level 4",
+    "Collection": "Letter Trails",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 54,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0009",
+    "Product": "Skills Handbook - Level 1",
+    "Collection": "Skills Handbook",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 68,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0010",
+    "Product": "Skills Handbook - Level 2",
+    "Collection": "Skills Handbook",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 85,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0011",
+    "Product": "Skills Handbook - Level 3",
+    "Collection": "Skills Handbook",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 89,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0012",
+    "Product": "Skills Handbook - Level 4",
+    "Collection": "Skills Handbook",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 91,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0013",
+    "Product": "Skills Workshop - Level 1",
+    "Collection": "Skills Workshop",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 56,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0014",
+    "Product": "Skills Workshop - Level 2",
+    "Collection": "Skills Workshop",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 58,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0015",
+    "Product": "Skills Workshop - Level 3",
+    "Collection": "Skills Workshop",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 81,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0016",
+    "Product": "Skills Workshop - Level 4",
+    "Collection": "Skills Workshop",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 49,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0017",
+    "Product": "Number Lab - Level 1",
+    "Collection": "Number Lab",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 35,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0018",
+    "Product": "Number Lab - Level 2",
+    "Collection": "Number Lab",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 63,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0019",
+    "Product": "Number Lab - Level 3",
+    "Collection": "Number Lab",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 74,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0020",
+    "Product": "Number Lab - Level 4",
+    "Collection": "Number Lab",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 86,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0021",
+    "Product": "Science Lab - Level 1",
+    "Collection": "Science Lab",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 53,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0022",
+    "Product": "Science Lab - Level 2",
+    "Collection": "Science Lab",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 37,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0023",
+    "Product": "Science Lab - Level 3",
+    "Collection": "Science Lab",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 63,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0024",
+    "Product": "Science Lab - Level 4",
+    "Collection": "Science Lab",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 65,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0025",
+    "Product": "English Horizons - Level 1",
+    "Collection": "English Horizons",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 75,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0026",
+    "Product": "English Horizons - Level 2",
+    "Collection": "English Horizons",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 54,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0027",
+    "Product": "English Horizons - Level 3",
+    "Collection": "English Horizons",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 88,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0028",
+    "Product": "English Horizons - Level 4",
+    "Collection": "English Horizons",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 74,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0029",
+    "Product": "Digital Makers - Level 1",
+    "Collection": "Digital Makers",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 74,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0030",
+    "Product": "Digital Makers - Level 2",
+    "Collection": "Digital Makers",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 43,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0031",
+    "Product": "Digital Makers - Level 3",
+    "Collection": "Digital Makers",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 80,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0032",
+    "Product": "Digital Makers - Level 4",
+    "Collection": "Digital Makers",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 59,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0033",
+    "Product": "Mila and Leo - Level 1",
+    "Collection": "Mila and Leo",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 91,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0034",
+    "Product": "Mila and Leo - Level 2",
+    "Collection": "Mila and Leo",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 95,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0035",
+    "Product": "Mila and Leo - Level 3",
+    "Collection": "Mila and Leo",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 93,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0036",
+    "Product": "Mila and Leo - Level 4",
+    "Collection": "Mila and Leo",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 79,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0037",
+    "Product": "Story Mix - Level 1",
+    "Collection": "Story Mix",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 84,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0038",
+    "Product": "Story Mix - Level 2",
+    "Collection": "Story Mix",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 66,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0039",
+    "Product": "Story Mix - Level 3",
+    "Collection": "Story Mix",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 87,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0040",
+    "Product": "Story Mix - Level 4",
+    "Collection": "Story Mix",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 79,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0041",
+    "Product": "Discovery Workbook - Level 1",
+    "Collection": "Discovery Workbook",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 77,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0042",
+    "Product": "Discovery Workbook - Level 2",
+    "Collection": "Discovery Workbook",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 53,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0043",
+    "Product": "Discovery Workbook - Level 3",
+    "Collection": "Discovery Workbook",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 59,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0044",
+    "Product": "Discovery Workbook - Level 4",
+    "Collection": "Discovery Workbook",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 47,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0045",
+    "Product": "Meadow Readers - Level 1",
+    "Collection": "Meadow Readers",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 47,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0046",
+    "Product": "Meadow Readers - Level 2",
+    "Collection": "Meadow Readers",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 88,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0047",
+    "Product": "Meadow Readers - Level 3",
+    "Collection": "Meadow Readers",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 44,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0048",
+    "Product": "Meadow Readers - Level 4",
+    "Collection": "Meadow Readers",
+    "Category": "Domestic Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 38,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0049",
+    "Product": "Maple Bridge - Learning Series 1",
+    "Collection": "Maple Bridge",
+    "Category": "Imported Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 106,
+    "Publisher": "Maple Bridge"
+  },
+  {
+    "Barcode": "BK-DEMO-0050",
+    "Product": "Maple Bridge - Learning Series 2",
+    "Collection": "Maple Bridge",
+    "Category": "Imported Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 89,
+    "Publisher": "Maple Bridge"
+  },
+  {
+    "Barcode": "BK-DEMO-0051",
+    "Product": "Maple Bridge - Learning Series 3",
+    "Collection": "Maple Bridge",
+    "Category": "Imported Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 121,
+    "Publisher": "Maple Bridge"
+  },
+  {
+    "Barcode": "BK-DEMO-0052",
+    "Product": "Maple Bridge - Learning Series 4",
+    "Collection": "Maple Bridge",
+    "Category": "Imported Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 158,
+    "Publisher": "Maple Bridge"
+  },
+  {
+    "Barcode": "BK-DEMO-0053",
+    "Product": "Maple Bridge - Learning Series 5",
+    "Collection": "Maple Bridge",
+    "Category": "Imported Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 155,
+    "Publisher": "Maple Bridge"
+  },
+  {
+    "Barcode": "BK-DEMO-0054",
+    "Product": "Maple Bridge - Learning Series 6",
+    "Collection": "Maple Bridge",
+    "Category": "Imported Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 117,
+    "Publisher": "Maple Bridge"
+  },
+  {
+    "Barcode": "BK-DEMO-0055",
+    "Product": "Cedar Lane - Learning Series 1",
+    "Collection": "Cedar Lane",
+    "Category": "Imported Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 139,
+    "Publisher": "Cedar Lane"
+  },
+  {
+    "Barcode": "BK-DEMO-0056",
+    "Product": "Cedar Lane - Learning Series 2",
+    "Collection": "Cedar Lane",
+    "Category": "Imported Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 72,
+    "Publisher": "Cedar Lane"
+  },
+  {
+    "Barcode": "BK-DEMO-0057",
+    "Product": "Cedar Lane - Learning Series 3",
+    "Collection": "Cedar Lane",
+    "Category": "Imported Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 133,
+    "Publisher": "Cedar Lane"
+  },
+  {
+    "Barcode": "BK-DEMO-0058",
+    "Product": "Cedar Lane - Learning Series 4",
+    "Collection": "Cedar Lane",
+    "Category": "Imported Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 74,
+    "Publisher": "Cedar Lane"
+  },
+  {
+    "Barcode": "BK-DEMO-0059",
+    "Product": "Cedar Lane - Learning Series 5",
+    "Collection": "Cedar Lane",
+    "Category": "Imported Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 153,
+    "Publisher": "Cedar Lane"
+  },
+  {
+    "Barcode": "BK-DEMO-0060",
+    "Product": "Cedar Lane - Learning Series 6",
+    "Collection": "Cedar Lane",
+    "Category": "Imported Schoolbooks",
+    "GlobalCategory": "Schoolbooks",
+    "Price": 101,
+    "Publisher": "Cedar Lane"
+  },
+  {
+    "Barcode": "BK-DEMO-0061",
+    "Product": "Core Curriculum - Workbook 1",
+    "Collection": "Core Curriculum",
+    "Category": "Core Curriculum",
+    "GlobalCategory": "Core Curriculum",
+    "Price": 40,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0062",
+    "Product": "Core Curriculum - Workbook 2",
+    "Collection": "Core Curriculum",
+    "Category": "Core Curriculum",
+    "GlobalCategory": "Core Curriculum",
+    "Price": 66,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0063",
+    "Product": "Core Curriculum - Workbook 3",
+    "Collection": "Core Curriculum",
+    "Category": "Core Curriculum",
+    "GlobalCategory": "Core Curriculum",
+    "Price": 46,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0064",
+    "Product": "Core Curriculum - Workbook 4",
+    "Collection": "Core Curriculum",
+    "Category": "Core Curriculum",
+    "GlobalCategory": "Core Curriculum",
+    "Price": 61,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0065",
+    "Product": "Core Curriculum - Workbook 5",
+    "Collection": "Core Curriculum",
+    "Category": "Core Curriculum",
+    "GlobalCategory": "Core Curriculum",
+    "Price": 61,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0066",
+    "Product": "Core Curriculum - Workbook 6",
+    "Collection": "Core Curriculum",
+    "Category": "Core Curriculum",
+    "GlobalCategory": "Core Curriculum",
+    "Price": 61,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0067",
+    "Product": "Core Curriculum - Workbook 7",
+    "Collection": "Core Curriculum",
+    "Category": "Core Curriculum",
+    "GlobalCategory": "Core Curriculum",
+    "Price": 63,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0068",
+    "Product": "Core Curriculum - Workbook 8",
+    "Collection": "Core Curriculum",
+    "Category": "Core Curriculum",
+    "GlobalCategory": "Core Curriculum",
+    "Price": 41,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0069",
+    "Product": "A World of Stories",
+    "Collection": "Reading Room",
+    "Category": "General Books",
+    "GlobalCategory": "General Books",
+    "Price": 102,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0070",
+    "Product": "The Curious Reader",
+    "Collection": "Reading Room",
+    "Category": "General Books",
+    "GlobalCategory": "General Books",
+    "Price": 132,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0071",
+    "Product": "Everyday Discovery",
+    "Collection": "Reading Room",
+    "Category": "General Books",
+    "GlobalCategory": "General Books",
+    "Price": 74,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0072",
+    "Product": "Learning Together",
+    "Collection": "Reading Room",
+    "Category": "General Books",
+    "GlobalCategory": "General Books",
+    "Price": 90,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0073",
+    "Product": "The Quiet Library",
+    "Collection": "Reading Room",
+    "Category": "General Books",
+    "GlobalCategory": "General Books",
+    "Price": 126,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0074",
+    "Product": "New Horizons",
+    "Collection": "Reading Room",
+    "Category": "General Books",
+    "GlobalCategory": "General Books",
+    "Price": 73,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0075",
+    "Product": "The Story Garden",
+    "Collection": "Reading Room",
+    "Category": "General Books",
+    "GlobalCategory": "General Books",
+    "Price": 135,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0076",
+    "Product": "An Atlas of Ideas",
+    "Collection": "Reading Room",
+    "Category": "General Books",
+    "GlobalCategory": "General Books",
+    "Price": 76,
+    "Publisher": "Northline Books"
+  },
+  {
+    "Barcode": "BK-DEMO-0077",
+    "Product": "Notebook A4 - Ruled",
+    "Collection": "Everyday Notes",
+    "Category": "School Supplies - Notebooks",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 11,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0078",
+    "Product": "Notebook A4 - Squared",
+    "Collection": "Everyday Notes",
+    "Category": "School Supplies - Notebooks",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 21,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0079",
+    "Product": "Notebook A4 - Plain",
+    "Collection": "Everyday Notes",
+    "Category": "School Supplies - Notebooks",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 11,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0080",
+    "Product": "Notebook A4 - Wide Ruled",
+    "Collection": "Everyday Notes",
+    "Category": "School Supplies - Notebooks",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 17,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0081",
+    "Product": "Notebook A5 - Ruled",
+    "Collection": "Everyday Notes",
+    "Category": "School Supplies - Notebooks",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 23,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0082",
+    "Product": "Notebook A5 - Squared",
+    "Collection": "Everyday Notes",
+    "Category": "School Supplies - Notebooks",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 20,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0083",
+    "Product": "Notebook A5 - Plain",
+    "Collection": "Everyday Notes",
+    "Category": "School Supplies - Notebooks",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 22,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0084",
+    "Product": "Notebook A5 - Wide Ruled",
+    "Collection": "Everyday Notes",
+    "Category": "School Supplies - Notebooks",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 20,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0085",
+    "Product": "Notebook B5 - Ruled",
+    "Collection": "Everyday Notes",
+    "Category": "School Supplies - Notebooks",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 13,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0086",
+    "Product": "Notebook B5 - Squared",
+    "Collection": "Everyday Notes",
+    "Category": "School Supplies - Notebooks",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 8,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0087",
+    "Product": "Notebook B5 - Plain",
+    "Collection": "Everyday Notes",
+    "Category": "School Supplies - Notebooks",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 8,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0088",
+    "Product": "Notebook B5 - Wide Ruled",
+    "Collection": "Everyday Notes",
+    "Category": "School Supplies - Notebooks",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 12,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0089",
+    "Product": "Pen Blue - 0.5 mm",
+    "Collection": "Everyday Writing",
+    "Category": "School Supplies - Pens",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 7,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0090",
+    "Product": "Pen Blue - 0.7 mm",
+    "Collection": "Everyday Writing",
+    "Category": "School Supplies - Pens",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 3,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0091",
+    "Product": "Pen Black - 0.5 mm",
+    "Collection": "Everyday Writing",
+    "Category": "School Supplies - Pens",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 3,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0092",
+    "Product": "Pen Black - 0.7 mm",
+    "Collection": "Everyday Writing",
+    "Category": "School Supplies - Pens",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 9,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0093",
+    "Product": "Pen Red - 0.5 mm",
+    "Collection": "Everyday Writing",
+    "Category": "School Supplies - Pens",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 9,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0094",
+    "Product": "Pen Red - 0.7 mm",
+    "Collection": "Everyday Writing",
+    "Category": "School Supplies - Pens",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 5,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0095",
+    "Product": "Pen Green - 0.5 mm",
+    "Collection": "Everyday Writing",
+    "Category": "School Supplies - Pens",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 4,
+    "Publisher": "Everyday Stationery"
+  },
+  {
+    "Barcode": "BK-DEMO-0096",
+    "Product": "Pen Green - 0.7 mm",
+    "Collection": "Everyday Writing",
+    "Category": "School Supplies - Pens",
+    "GlobalCategory": "School Supplies (Notebooks, Pens and Paper)",
+    "Price": 3,
+    "Publisher": "Everyday Stationery"
+  }
+]

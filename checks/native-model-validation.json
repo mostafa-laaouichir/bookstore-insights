@@ -1,0 +1,12 @@
+{
+  "checkedIn": "Power BI Desktop DAX query view",
+  "revenue": 54558217.85,
+  "units": 1044490,
+  "customersServed": 152,
+  "previousYearRevenueThroughReportingMonth": 44055070.37,
+  "budgetToDate": 65750293.69,
+  "inventoryValue": 5375482.38,
+  "openOrderValue": 1354621,
+  "currentSalesRows": 3763,
+  "matchesIndependentCsvAggregation": true
+}

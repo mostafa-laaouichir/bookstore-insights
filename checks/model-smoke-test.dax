@@ -1,0 +1,16 @@
+-- Run in Power BI Desktop DAX Query View after Home > Refresh.
+EVALUATE
+ROW(
+    "Revenue", [Revenue 2026],
+    "Units", [QV 26],
+    "CustomersServed", [Clients servis 26],
+    "PreviousYearRevenueThroughReportingMonth", [CA_Cumulé_2025],
+    "BudgetToDate", [Budget_Cumulé_2026],
+    "InventoryValue", SUM(Inventory[Valeur]),
+    "OpenOrderValue", SUM(OpenOrders[Valeur]),
+    "MisnamedSupplies",
+        COUNTROWS(FILTER(Sales_2026,
+            (CONTAINSSTRING(Sales_2026[Catégorie 1], "Notebooks") && NOT CONTAINSSTRING(Sales_2026[Product label (English)], "Notebook"))
+            || (CONTAINSSTRING(Sales_2026[Catégorie 1], "Pens") && NOT CONTAINSSTRING(Sales_2026[Product label (English)], "Pen"))
+        ))
+)

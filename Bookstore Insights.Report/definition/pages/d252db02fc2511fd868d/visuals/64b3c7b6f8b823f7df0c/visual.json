@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "64b3c7b6f8b823f7df0c",
+  "position": {
+    "x": 95.71428571428572,
+    "y": 217.14285714285717,
+    "z": 12000,
+    "height": 244.28571428571428,
+    "width": 762.8571428571429,
+    "tabOrder": 15000
+  },
+  "visualGroup": {
+    "displayName": "Trend budgétaire & tendance",
+    "groupMode": "ScaleMode"
+  }
+}

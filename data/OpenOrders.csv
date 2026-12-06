@@ -1,0 +1,65 @@
+Adresse de destination,Code client,Code-barres,Date Commande,Date de disponibilité,Demande,Département,Editeur,En Stock,Prix de vente,Quantité,Réservé par,Transfert,Valeur,Collection,Statut,Statut_Source,Statut_Code
+Demo fulfilment destination,CUST-0110,BK-DEMO-0002,2026-08-29,2026-10-07,564,Domestic Schoolbooks,Northline Books,1501,87,564,Greenhill Reading House,No,49068,Studio Arts,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0119,BK-DEMO-0003,2026-08-31,2026-10-07,529,Domestic Schoolbooks,Northline Books,347,38,529,Silverleaf Learning Hub,No,20102,Studio Arts,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0037,BK-DEMO-0005,2026-09-10,2026-10-07,612,Domestic Schoolbooks,Northline Books,1607,51,612,Linden Education,No,31212,Letter Trails,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0099,BK-DEMO-0006,2026-09-05,2026-10-07,371,Domestic Schoolbooks,Northline Books,2212,75,371,Seabrook Reading House,No,27825,Letter Trails,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0141,BK-DEMO-0008,2026-09-07,2026-10-07,612,Domestic Schoolbooks,Northline Books,2292,54,612,Maple Academy,No,33048,Letter Trails,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0047,BK-DEMO-0009,2026-08-23,2026-10-07,630,Domestic Schoolbooks,Northline Books,1750,68,630,Bluebird Education,No,42840,Skills Handbook,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0058,BK-DEMO-0011,2026-09-14,2026-10-07,491,Domestic Schoolbooks,Northline Books,1256,89,491,Elmwood Stationery,No,43699,Skills Handbook,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0137,BK-DEMO-0012,2026-08-26,2026-10-07,194,Domestic Schoolbooks,Northline Books,1051,91,194,Brightwater Academy,No,17654,Skills Handbook,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0049,BK-DEMO-0014,2026-08-23,2026-10-07,253,Domestic Schoolbooks,Northline Books,422,58,253,Willow Stationery,No,14674,Skills Workshop,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0050,BK-DEMO-0015,2026-08-04,2026-10-07,457,Domestic Schoolbooks,Northline Books,1816,81,457,Cedar Stationery,No,37017,Skills Workshop,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0064,BK-DEMO-0017,2026-08-04,2026-10-07,525,Domestic Schoolbooks,Northline Books,2231,35,525,Pinecrest Stationery,No,18375,Number Lab,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0079,BK-DEMO-0018,2026-09-23,2026-10-07,370,Domestic Schoolbooks,Northline Books,2611,63,370,Bluebird Bookshop,No,23310,Number Lab,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0121,BK-DEMO-0020,2026-09-23,2026-10-07,177,Domestic Schoolbooks,Northline Books,410,86,177,Brightwater Learning Hub,No,15222,Number Lab,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0147,BK-DEMO-0021,2026-08-13,2026-10-07,432,Domestic Schoolbooks,Northline Books,1190,53,432,Seabrook Community Books,No,22896,Science Lab,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0038,BK-DEMO-0023,2026-08-12,2026-10-07,393,Domestic Schoolbooks,Northline Books,846,63,393,Westbridge Education,No,24759,Science Lab,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0071,BK-DEMO-0024,2026-08-07,2026-10-07,394,Domestic Schoolbooks,Northline Books,0,65,394,Silverleaf Bookshop,No,25610,Science Lab,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0124,BK-DEMO-0026,2026-09-03,2026-10-07,151,Domestic Schoolbooks,Northline Books,1029,54,151,Northgate Learning Hub,No,8154,English Horizons,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0149,BK-DEMO-0027,2026-09-29,2026-10-07,241,Domestic Schoolbooks,Northline Books,3060,88,241,Linden Community Books,No,21208,English Horizons,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0115,BK-DEMO-0029,2026-08-22,2026-10-07,188,Domestic Schoolbooks,Northline Books,1524,74,188,Seabrook Learning Hub,No,13912,Digital Makers,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0074,BK-DEMO-0030,2026-08-17,2026-10-07,430,Domestic Schoolbooks,Northline Books,1522,43,430,Elmwood Bookshop,No,18490,Digital Makers,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0111,BK-DEMO-0032,2026-08-12,2026-10-07,91,Domestic Schoolbooks,Northline Books,1359,59,91,Bluebird Reading House,No,5369,Digital Makers,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0067,BK-DEMO-0033,2026-09-24,2026-10-07,21,Domestic Schoolbooks,Northline Books,1189,91,21,Seabrook Bookshop,No,1911,Mila and Leo,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0007,BK-DEMO-0035,2026-10-05,2026-10-07,340,Domestic Schoolbooks,Northline Books,1045,93,340,Silverleaf Books,No,31620,Mila and Leo,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0057,BK-DEMO-0036,2026-09-07,2026-10-07,291,Domestic Schoolbooks,Northline Books,1913,79,291,Brightwater Stationery,No,22989,Mila and Leo,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0017,BK-DEMO-0038,2026-08-08,2026-10-07,639,Domestic Schoolbooks,Northline Books,1091,66,639,Willow Learning,No,42174,Story Mix,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0070,BK-DEMO-0039,2026-09-29,2026-10-07,579,Domestic Schoolbooks,Northline Books,295,87,579,Westbridge Bookshop,No,50373,Story Mix,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0158,BK-DEMO-0041,2026-08-06,2026-10-07,94,Domestic Schoolbooks,Northline Books,1180,77,94,Greenhill Community Books,No,7238,Discovery Workbook,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0051,BK-DEMO-0042,2026-10-02,2026-10-07,233,Domestic Schoolbooks,Northline Books,246,53,233,Seabrook Stationery,No,12349,Discovery Workbook,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0053,BK-DEMO-0044,2026-08-18,2026-10-07,667,Domestic Schoolbooks,Northline Books,1519,47,667,Linden Stationery,No,31349,Discovery Workbook,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0027,BK-DEMO-0045,2026-08-17,2026-10-07,528,Domestic Schoolbooks,Northline Books,334,47,528,Clover Learning,No,24816,Meadow Readers,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0124,BK-DEMO-0047,2026-09-26,2026-10-07,657,Domestic Schoolbooks,Northline Books,0,44,657,Northgate Learning Hub,No,28908,Meadow Readers,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0050,BK-DEMO-0048,2026-08-07,2026-10-07,615,Domestic Schoolbooks,Northline Books,1983,38,615,Cedar Stationery,No,23370,Meadow Readers,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0077,BK-DEMO-0050,2026-09-20,2026-10-07,46,Imported Schoolbooks,Maple Bridge,138,89,46,Maple Bookshop,No,4094,Maple Bridge,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0084,BK-DEMO-0051,2026-10-01,2026-10-07,444,Imported Schoolbooks,Maple Bridge,172,121,444,Meadow School Network,No,53724,Maple Bridge,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0130,BK-DEMO-0053,2026-08-30,2026-10-07,511,Imported Schoolbooks,Maple Bridge,2298,155,511,Cedar Academy,No,79205,Maple Bridge,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0051,BK-DEMO-0054,2026-09-20,2026-10-07,342,Imported Schoolbooks,Maple Bridge,2550,117,342,Seabrook Stationery,No,40014,Maple Bridge,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0148,BK-DEMO-0056,2026-09-22,2026-10-07,153,Imported Schoolbooks,Cedar Lane,1157,72,153,Meadow Community Books,No,11016,Cedar Lane,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0133,BK-DEMO-0057,2026-08-15,2026-10-07,531,Imported Schoolbooks,Cedar Lane,1816,133,531,Linden Academy,No,70623,Cedar Lane,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0022,BK-DEMO-0059,2026-08-19,2026-10-07,242,Imported Schoolbooks,Cedar Lane,1528,153,242,Westbridge Learning,No,37026,Cedar Lane,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0077,BK-DEMO-0060,2026-08-13,2026-10-07,131,Imported Schoolbooks,Cedar Lane,1033,101,131,Maple Bookshop,No,13231,Cedar Lane,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0067,BK-DEMO-0062,2026-09-16,2026-10-07,471,Core Curriculum,Northline Books,2014,66,471,Seabrook Bookshop,No,31086,Core Curriculum,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0109,BK-DEMO-0063,2026-10-05,2026-10-07,325,Core Curriculum,Northline Books,2024,46,325,Maple Reading House,No,14950,Core Curriculum,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0068,BK-DEMO-0065,2026-09-30,2026-10-07,128,Core Curriculum,Northline Books,1604,61,128,Meadow Bookshop,No,7808,Core Curriculum,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0154,BK-DEMO-0066,2026-08-08,2026-10-07,358,Core Curriculum,Northline Books,2168,61,358,Elmwood Community Books,No,21838,Core Curriculum,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0027,BK-DEMO-0068,2026-09-15,2026-10-07,369,Core Curriculum,Northline Books,141,41,369,Clover Learning,No,15129,Core Curriculum,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0065,BK-DEMO-0069,2026-08-30,2026-10-07,186,General Books,Northline Books,1271,102,186,Willow Bookshop,No,18972,Reading Room,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0055,BK-DEMO-0071,2026-08-16,2026-10-07,194,General Books,Northline Books,2297,74,194,Silverleaf Stationery,No,14356,Reading Room,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0098,BK-DEMO-0072,2026-09-10,2026-10-07,399,General Books,Northline Books,824,90,399,Cedar Reading House,No,35910,Reading Room,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0122,BK-DEMO-0074,2026-10-01,2026-10-07,39,General Books,Northline Books,1613,73,39,Elmwood Learning Hub,No,2847,Reading Room,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0102,BK-DEMO-0075,2026-08-26,2026-10-07,239,General Books,Northline Books,1057,135,239,Westbridge Reading House,No,32265,Reading Room,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0092,BK-DEMO-0077,2026-08-11,2026-10-07,282,School Supplies - Notebooks,Everyday Stationery,2038,11,282,Northgate School Network,No,3102,Everyday Notes,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0066,BK-DEMO-0078,2026-09-24,2026-10-07,418,School Supplies - Notebooks,Everyday Stationery,2134,21,418,Cedar Bookshop,No,8778,Everyday Notes,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0088,BK-DEMO-0080,2026-09-08,2026-10-07,188,School Supplies - Notebooks,Everyday Stationery,607,17,188,Oakfield School Network,No,3196,Everyday Notes,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0154,BK-DEMO-0081,2026-09-07,2026-10-07,427,School Supplies - Notebooks,Everyday Stationery,2066,23,427,Elmwood Community Books,No,9821,Everyday Notes,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0049,BK-DEMO-0083,2026-09-26,2026-10-07,54,School Supplies - Notebooks,Everyday Stationery,1953,22,54,Willow Stationery,No,1188,Everyday Notes,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0079,BK-DEMO-0084,2026-09-10,2026-10-07,698,School Supplies - Notebooks,Everyday Stationery,3032,20,698,Bluebird Bookshop,No,13960,Everyday Notes,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0097,BK-DEMO-0086,2026-08-14,2026-10-07,130,School Supplies - Notebooks,Everyday Stationery,1395,8,130,Willow Reading House,No,1040,Everyday Notes,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0134,BK-DEMO-0087,2026-08-08,2026-10-07,531,School Supplies - Notebooks,Everyday Stationery,1057,8,531,Westbridge Academy,No,4248,Everyday Notes,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0066,BK-DEMO-0089,2026-09-30,2026-10-07,630,School Supplies - Pens,Everyday Stationery,2114,7,630,Cedar Bookshop,No,4410,Everyday Writing,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0081,BK-DEMO-0090,2026-09-23,2026-10-07,554,School Supplies - Pens,Everyday Stationery,2133,3,554,Willow School Network,No,1662,Everyday Writing,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0046,BK-DEMO-0092,2026-09-12,2026-10-07,58,School Supplies - Pens,Everyday Stationery,133,9,58,Greenhill Education,No,522,Everyday Writing,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0052,BK-DEMO-0093,2026-09-01,2026-10-07,632,School Supplies - Pens,Everyday Stationery,0,9,632,Meadow Stationery,No,5688,Everyday Writing,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0074,BK-DEMO-0095,2026-08-26,2026-10-07,114,School Supplies - Pens,Everyday Stationery,2253,4,114,Elmwood Bookshop,No,456,Everyday Writing,Open,confirmed,OPEN
+Demo fulfilment destination,CUST-0083,BK-DEMO-0096,2026-09-15,2026-10-07,305,School Supplies - Pens,Everyday Stationery,478,3,305,Seabrook School Network,No,915,Everyday Writing,Open,confirmed,OPEN

@@ -1,0 +1,188 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 3805.5555555555557
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 304.59979603799366,
+            "y": 4185.4313790730821
+          },
+          "nodeIndex": "Budget_2026",
+          "nodeLineageTag": "0f115ad5-24ec-4b87-bd99-6ad070fbe02b",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 638.53418883110737,
+            "y": 4211.9280987127377
+          },
+          "nodeIndex": "SalesRepBudget",
+          "nodeLineageTag": "b0136bd0-5e00-449c-8de3-2f991fbbef84",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 30.579238553279538,
+            "y": 4542.3966803369585
+          },
+          "nodeIndex": "Sales_2026",
+          "nodeLineageTag": "8739da7c-aefc-45d0-b468-df2511b5e14b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 312.08251891362374,
+            "y": 4542.3966803369585
+          },
+          "nodeIndex": "OpenOrders",
+          "nodeLineageTag": "36d56959-6db0-46fb-ad5b-a8dd59ae8b99",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 593.58579927396818,
+            "y": 4544.3966803369585
+          },
+          "nodeIndex": "Inventory",
+          "nodeLineageTag": "8c515064-afff-4cbb-a390-eb8ec7ed1e88",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 867.59892071534534,
+            "y": 4547.3901196162706
+          },
+          "nodeIndex": "Sales_2025",
+          "nodeLineageTag": "dfd1a1f4-dbad-47aa-aaa9-282fc181d832",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 1121.0196821620657,
+            "y": 4351.430431506742
+          },
+          "nodeIndex": "Calendar",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 1374.4404436087862,
+            "y": 4318.9402725877753
+          },
+          "nodeIndex": "ReportMeasures",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 2982.8430836863181,
+            "y": 4032.9478740628992
+          },
+          "nodeIndex": "PeriodSelector",
+          "nodeLineageTag": "ad5d70c5-55ef-4fc0-8db6-f1c444d71289",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 9
+        },
+        {
+          "location": {
+            "x": 1389.6007064719408,
+            "y": 4595.9370361573128
+          },
+          "nodeIndex": "SalesRepresentatives",
+          "nodeLineageTag": "fc732dee-3421-44c6-b9d6-b7b2477fcd40",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 10
+        },
+        {
+          "location": {
+            "x": 1375.785548619988,
+            "y": 5083.6293782988669
+          },
+          "nodeIndex": "Products",
+          "nodeLineageTag": "e8032f6d-3fb1-4f5a-81ad-f96414fa11a4",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 12
+        },
+        {
+          "location": {
+            "x": 1386.389329754963,
+            "y": 4831.2518550943259
+          },
+          "nodeIndex": "CustomerSegments",
+          "nodeLineageTag": "bfd4b7f1-3485-4e43-9639-7aa62e870d1d",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3489.684606579759,
+            "y": 0
+          },
+          "nodeIndex": "Collections",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Toutes les tables",
+      "zoomValue": 36,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Toutes les tables",
+  "defaultDiagram": "Toutes les tables"
+}

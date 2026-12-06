@@ -1,0 +1,28 @@
+table SalesRepresentatives
+	lineageTag: fc732dee-3421-44c6-b9d6-b7b2477fcd40
+
+	column Commercial
+		lineageTag: f6c82755-e33a-447e-bfb2-31456d742013
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: Sales_2026[Commercial]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition SalesRepresentatives = calculated
+		mode: import
+		source = ```
+				
+				FILTER(
+				    DISTINCT(
+				        UNION(
+				            VALUES('Sales_2026'[Commercial]), 
+				            VALUES('SalesRepBudget'[COMMERCIAL])
+				        )
+				    ),
+				    NOT(ISBLANK([Commercial]))
+				)
+				```
+
+	annotation PBI_Id = 6f8e941273744ff88ff5073c955ce427
+

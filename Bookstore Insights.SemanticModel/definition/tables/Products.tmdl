@@ -1,0 +1,41 @@
+table Products
+	lineageTag: e8032f6d-3fb1-4f5a-81ad-f96414fa11a4
+
+	column Code-barres
+		lineageTag: 3f970e88-3acb-4723-9003-6c06c2f23d36
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Code-barres]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Products = calculated
+		mode: import
+		source =
+				
+				FILTER(
+				    DISTINCT(
+				        UNION(
+				            SELECTCOLUMNS(
+				                'Sales_2026',
+				                "Code-barres", 'Sales_2026'[Code_barres]
+				            ),
+				            SELECTCOLUMNS(
+				                'Sales_2025',
+				                "Code-barres", 'Sales_2025'[BARCODE]
+				            ),
+				            SELECTCOLUMNS(
+				                'Inventory',
+				                "Code-barres", 'Inventory'[Produit/Code-barres]
+				            ),
+				            SELECTCOLUMNS(
+				                'OpenOrders',
+				                "Code-barres", 'OpenOrders'[Code-barres]
+				            )
+				        )
+				    ),
+				    NOT ISBLANK([Code-barres]) && [Code-barres] <> ""
+				)
+
+	annotation PBI_Id = fa64b400a6134b6aa6c556f96a1b2a72
+

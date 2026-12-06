@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Refresh_page (Publisher Analysis)",
+  "name": "ba66227600bb3a1c0733",
+  "options": {
+    "targetVisualNames": [
+      "ef130630c750c2d392e0"
+    ]
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "cd90644584101315429c",
+    "sections": {
+      "cd90644584101315429c": {
+        "visualContainers": {
+          "22768cc634275c261c45": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "944fb8a399e080bec54c": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "d187c1ca23071080cbb5": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "6fadb334b23005423b57": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "5f91cbb8c848250e1ecd",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "ReportMeasures"
+                        }
+                      },
+                      "Property": "Header Title Pro 1"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+              "objects": {}
+            }
+          },
+          "b5d5f7df533bc4031b44": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "ef130630c750c2d392e0": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          }
+        }
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "true"
+                  }
+                }
+              },
+              "visible": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

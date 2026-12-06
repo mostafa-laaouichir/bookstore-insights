@@ -1,0 +1,97 @@
+table Budget_2026
+	lineageTag: 0f115ad5-24ec-4b87-bd99-6ad070fbe02b
+
+	measure test = ```
+			
+			
+			    CALCULATE(
+			        [CA 2026],
+			        ALLSELECTED(Sales_2026),
+			        NOT(ISBLANK(Sales_2026[Titre])),
+			        Sales_2026[Titre] <> ""
+			    )
+			
+			```
+		lineageTag: 900ded17-b336-4a00-acae-5cba655c49e6
+
+		changedProperty = IsHidden
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DEPARTEMENT
+		dataType: string
+		lineageTag: 015da2ae-0a84-44ff-9c53-f69af040e89b
+		summarizeBy: none
+		sourceColumn: DEPARTEMENT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column MOIS
+		dataType: string
+		lineageTag: 8c05240b-ab96-4f6a-9c58-e05f4a5a0b9d
+		summarizeBy: none
+		sourceColumn: MOIS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column BUDGET
+		dataType: double
+		lineageTag: e3a49505-3c8e-4c0c-8018-3bf9f7a42ca1
+		summarizeBy: sum
+		sourceColumn: BUDGET
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column NUMERO_DU_MOIS
+		dataType: int64
+		formatString: 0
+		lineageTag: bad183e1-13b8-4e5d-b34f-00610c368d93
+		summarizeBy: sum
+		sourceColumn: NUMERO_DU_MOIS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CATEGORIE
+		dataType: string
+		lineageTag: 222c1055-d68e-430b-8ac8-75bfefeec304
+		summarizeBy: none
+		sourceColumn: CATEGORIE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date = DATE(2026, 'Budget_2026'[NUMERO_DU_MOIS] , 1)
+		formatString: General Date
+		lineageTag: 64f757a4-54a6-449a-a829-80f57e46981b
+		summarizeBy: none
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Budget_2026 = m
+		mode: import
+		source =
+				let
+				    Payload = Text.Combine({"pZhBb+M2EEb/iuGzSnDImeHw2O6iRRfotkCOwR4SV9gN1okMxy6w/74ztBSrgVKJCuCjvucRn4ZD6fZ2+7F7bJ9PD7vNze5b1+3vu+7787bZfrp7Ot8df2wbAJAcxVFsoJm++ktzu/398dAdT+3fb2EiY+LkPBll8mKjfOiO7ebD+Xh82J3358cxIHgKkV0EA7y+zrK/tU/t8W6/+eX1Xwf0yUdX6v/vRRa7lLC5OR8O+4f2efPT5nN3aieWQQTZpVL//2WmmX+1T69qkpAd4jStXG2gN+T82t4f+7IwSABykppQb+fKwQjE4IgMU6FnVAmz9+CkEJb4uUajjxKTPWGh3tCoAg+JxeWyFKsVXXkhg0THMI2bc/TH3XH3rSwL+5hdpCbWC+ohxKI96FiMUWGnj4coIr4vYYmaIacdJ+yg5Gq9DPefY4pgqxjfIaWHYQi6hySZZs0Z+flwfNhrRRGRtCSPDdYb6SHEOUh2bIgKIUMJuijabRgtvkRInwvaYRRcKLlaIcN/o+QkLmZjrBYyFBRR92TgadZ8i1jXJvYhRicNrekPJUiSFJLLbISq7ijblgh4x9nCy3rDtksOnMUJWqq+M8o4Q63aWpre1Rc/7FmMpBMgTJPmJHw6P7VajgRE720A8IopXxgQdMe0QRuMUTPjSxxjEtA0W3rRgC+xKBiJbYPhFeO9v3kt27uUDbF+tl/uIqescxSnUfMy9iZUz1vZNmxu0hoZxkBIGGhgVMmwOIcAqA9VtvQyGfvLUw1B28mXXL2N8teeMpPLYoh32Nhfjn66Q7mA06zZiXH+en4+bZtMos0KLkMjK0ZGTwlJp7jo/EKj1EyNHgB6hGY9hEIpY9HcGJJEkNHmlawYHAMkeJ165Kj8/frRMSxH1rMrv0mbc3PTHk7t4317vOwciGBPa67XMwJFBDBDoYAqDI0YrJapzMS8zNEomzla33uwbK2mEScF0jHvKBlntagRUKddTt422UngnKs/d6fuwsn2KlYqA1+v6oUDDJ7QuyCFU2HqBaGHQE9gA9gIS0S9RPUABboaGEq01tP1Jgj0Z5uKYVZreuGxLopYP03j5iR97v7pbQPHRNpPZmnFO/8VJFkPOVg+HdS99Y9rYYrkohTEEk3XLGKSGIbbqPU0riFlXdmMhbNa1Kgw0pVx/BZvztTHdjdUpu/tat0h6+5cb+oK0nc0tM8zUDgVpka12Fsq2kkaFn4BuGYxE2Mqlld8AhjXQDoh3WU1Vosa1RVZ3/L0NDfNu4j68i8="}),
+				    Rows = Json.Document(Binary.Decompress(Binary.FromText(Payload, BinaryEncoding.Base64), Compression.Deflate)),
+				    Source = Table.FromRows(Rows, {"DEPARTEMENT", "MOIS", "BUDGET", "NUMERO_DU_MOIS", "CATEGORIE"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"DEPARTEMENT", type text}, {"MOIS", type text}, {"BUDGET", type number}, {"NUMERO_DU_MOIS", Int64.Type}, {"CATEGORIE", type text}}, "en-US")
+				in
+				    Typed
+
+	changedProperty = IsHidden
+
+	annotation PBI_ResultType = Table
+

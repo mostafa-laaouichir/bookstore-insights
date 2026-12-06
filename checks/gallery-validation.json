@@ -1,0 +1,16 @@
+{
+  "pages": 7,
+  "nativeExport": "Power BI Desktop",
+  "format": "960 x 540 pt, landscape 16:9",
+  "galleryImages": [
+    "landing",
+    "overview",
+    "domestic-schoolbooks",
+    "school-supplies",
+    "segments",
+    "sales-team",
+    "publisher-analysis"
+  ],
+  "data": "synthetic demo",
+  "pdfSha256": "9860ab0622b88e4f1b5b137036e0d4302a3d319dc2ffa59a3723c8e7dc157d71"
+}

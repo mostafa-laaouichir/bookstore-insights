@@ -1,0 +1,116 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "reportmeasures.ca_cumulé_2025": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ReportMeasures",
+			          "ConceptualProperty": "CA_Cumulé_2025"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Revenue 2025": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "reportmeasures.budget_cumulé_2026": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ReportMeasures",
+			          "ConceptualProperty": "Budget_Cumulé_2026"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Budget": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "reportmeasures.revenue_2026": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ReportMeasures",
+			          "ConceptualProperty": "Revenue 2026"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Revenue": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "reportmeasures.qv_26": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ReportMeasures",
+			          "ConceptualProperty": "QV 26"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Units sold": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "reportmeasures.clients_servis_26": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ReportMeasures",
+			          "ConceptualProperty": "Clients servis 26"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Customers served": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

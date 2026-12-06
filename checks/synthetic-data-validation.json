@@ -1,0 +1,33 @@
+{
+  "seed": 20261206,
+  "dataClassification": "independently generated synthetic data",
+  "reportDate": "2026-10-06",
+  "productCount": 96,
+  "customerCount": 160,
+  "rows": {
+    "Sales_2026": 3763,
+    "Sales_2025": 4765,
+    "Inventory": 96,
+    "OpenOrders": 64,
+    "Budget_2026": 72,
+    "SalesRepBudget": 42
+  },
+  "totals": {
+    "revenue": 54558217.85,
+    "units": 1044490,
+    "customersServed": 152,
+    "previousYearRevenueToDate": 43118224.86,
+    "budgetToDate": 65750293.69,
+    "inventoryValue": 5375482.38,
+    "openOrderValue": 1354621,
+    "previousYearRevenueThroughReportingMonth": 44055070.37
+  },
+  "files": {
+    "Budget_2026.csv": "95e297458d83c99682fb1845047c7c8d6a3cb01bee6c57e3fe7ade1e31528134",
+    "Inventory.csv": "5a3f3f72895ec6c5250e73fb808d8a50004387ec086fd20bfaa183ad34f8bd93",
+    "OpenOrders.csv": "7fd096871ac3f60367adb10619137966c2a107752ab27b4db41269982313fab9",
+    "Sales_2025.csv": "b58c947cc7121098ee791c73ed05a88aee6b0bb722340d31189faffc9c4257b3",
+    "Sales_2026.csv": "ec82574092e34a4673fde77c782ab7118d19d7dd43171934a6a235c1e83036e6",
+    "SalesRepBudget.csv": "e7bf4720f2b59270fd441d9f5e357a9c4c46301fa87f462964e172832b7dbe7e"
+  }
+}

@@ -1,0 +1,62 @@
+table SalesRepBudget
+	lineageTag: b0136bd0-5e00-449c-8de3-2f991fbbef84
+
+	column DEPARTEMENT
+		dataType: string
+		lineageTag: 284577c0-8f30-40b2-a0f3-d170f7f89f1a
+		summarizeBy: none
+		sourceColumn: DEPARTEMENT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMMERCIAL
+		dataType: string
+		lineageTag: eb0840b9-3484-4482-a294-0691b7c5c52e
+		summarizeBy: none
+		sourceColumn: COMMERCIAL
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column BUDGET
+		dataType: double
+		lineageTag: 8257a6ae-40cb-475d-b071-98e7c2268c67
+		summarizeBy: sum
+		sourceColumn: BUDGET
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CATEGORIE
+		dataType: string
+		lineageTag: 2647fad1-efe8-447b-afc0-092c56073efa
+		summarizeBy: none
+		sourceColumn: CATEGORIE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition SalesRepBudget = m
+		mode: import
+		source =
+				let
+				    Payload = Text.Combine({"pZZNb9swDED/ipBzJogURVHHthv2AXQb2t6CHtxEWIM5UeAmwPrvJ6eXKnFbKzkaEJ8oPpHybDb5nFbxabucq9v5Y0rtQ0p/nybTyUUb/6nr1P1p1pMpeWLyqD1Nh9ffT2eT76tN6rZx8R4IAcRb1pJBg+t70FXqorradd1yvmt3q0MGiwNvtA3To5V99Ne4jl3Tqsuh/QGsBMOa8/7lwj70JRF1u9ts2mV8Up/Uz7SNgwdxgF5I28x5L2qY+juuBzJz3hlt/BBwH9Cz3pD1o1kto/rStsv8ZYMhyQUCrJdVgJACOHRaqlwVCM9kgTSOU1WEMhuRoK2tN1VwHFEwmYNnmCqA4MTjW+o/MnXbrNRVk0vZ5a4yYByjZlsv6jUHRHKVvWaoEvUa4XNjgmjw40S9DhW2KOakjjooRkDQKGdoKk4UQnD70tZLukkPy7X61jzH/EXWGPA5s1BvqQCBWLIE2vsqTQVDrCNkDTTOUxkbCMzLLakVVXAcCzqnwxmiyroEsWg08imq7prnNnXqJsZFVuWAvX8pT62qAoSGGPrO5CpVBYOtOIvajjNVngPR5UeSXL2pgmMZyZCGwSYYqaoAAgfJo49OGn3XaRG7tbrrmkXsx3t+79jtS1zrqiRZyi+FEe1dlawSkodF/56P7KsyFijfujxs4ITOKkmCxojV/pzeKokIzvigZZD4kbFf28fYqYv5PO3W2/7PAr2zjrWrV3aIAmQAg/ujVkg7yoit5TxSYZy3oyyM5Fto9295rbmjVAQx0P7P9mR3h0xPWZ928La8+/8="}),
+				    Rows = Json.Document(Binary.Decompress(Binary.FromText(Payload, BinaryEncoding.Base64), Compression.Deflate)),
+				    Source = Table.FromRows(Rows, {"DEPARTEMENT", "COMMERCIAL", "BUDGET", "CATEGORIE"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"DEPARTEMENT", type text}, {"COMMERCIAL", type text}, {"BUDGET", type number}, {"CATEGORIE", type text}}, "en-US")
+				in
+				    Typed
+
+	changedProperty = IsHidden
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

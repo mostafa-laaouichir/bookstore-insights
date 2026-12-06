@@ -1,0 +1,398 @@
+{
+  "Sales_2026": [
+    {
+      "name": "Catégorie",
+      "type": "String"
+    },
+    {
+      "name": "Catégorie_globale",
+      "type": "String"
+    },
+    {
+      "name": "Code_Client",
+      "type": "String"
+    },
+    {
+      "name": "Commercial",
+      "type": "String"
+    },
+    {
+      "name": "Segment",
+      "type": "String"
+    },
+    {
+      "name": "Code_barres",
+      "type": "String"
+    },
+    {
+      "name": "Coran",
+      "type": "String"
+    },
+    {
+      "name": "Date",
+      "type": "DateTime"
+    },
+    {
+      "name": "Mois",
+      "type": "Int64"
+    },
+    {
+      "name": "Numéro",
+      "type": "String"
+    },
+    {
+      "name": "Partenaire",
+      "type": "String"
+    },
+    {
+      "name": "Prix_unitaire",
+      "type": "String"
+    },
+    {
+      "name": "Produit",
+      "type": "String"
+    },
+    {
+      "name": "Remise",
+      "type": "String"
+    },
+    {
+      "name": "Statut",
+      "type": "String"
+    },
+    {
+      "name": "Taxes",
+      "type": "String"
+    },
+    {
+      "name": "Arriyada",
+      "type": "String"
+    },
+    {
+      "name": "Quantité",
+      "type": "Double"
+    },
+    {
+      "name": "Montant",
+      "type": "Double"
+    },
+    {
+      "name": "Catégorie 1",
+      "type": "String"
+    },
+    {
+      "name": "Client",
+      "type": "String"
+    },
+    {
+      "name": "Titre",
+      "type": "String"
+    },
+    {
+      "name": "COLLECTION",
+      "type": "String"
+    }
+  ],
+  "Sales_2025": [
+    {
+      "name": "Catégorie",
+      "type": "String"
+    },
+    {
+      "name": "Catégorie_globale",
+      "type": "String"
+    },
+    {
+      "name": "CODE_CLI",
+      "type": "String"
+    },
+    {
+      "name": "Commercial",
+      "type": "String"
+    },
+    {
+      "name": "Segment",
+      "type": "String"
+    },
+    {
+      "name": "CLIENT",
+      "type": "String"
+    },
+    {
+      "name": "NO_FACT",
+      "type": "String"
+    },
+    {
+      "name": "SKU",
+      "type": "String"
+    },
+    {
+      "name": "BARCODE",
+      "type": "String"
+    },
+    {
+      "name": "Coran",
+      "type": "String"
+    },
+    {
+      "name": "Arriyada",
+      "type": "String"
+    },
+    {
+      "name": "Date",
+      "type": "DateTime"
+    },
+    {
+      "name": "Mois",
+      "type": "Int64"
+    },
+    {
+      "name": "TITRE",
+      "type": "String"
+    },
+    {
+      "name": "EDITEUR",
+      "type": "String"
+    },
+    {
+      "name": "FOURNISSEUR_PRINCIPAL",
+      "type": "String"
+    },
+    {
+      "name": "CMP",
+      "type": "Double"
+    },
+    {
+      "name": "QUANTITE",
+      "type": "Double"
+    },
+    {
+      "name": "PRIX",
+      "type": "Double"
+    },
+    {
+      "name": "REMISE",
+      "type": "Double"
+    },
+    {
+      "name": "PRIX_NET",
+      "type": "Double"
+    },
+    {
+      "name": "TOTAL_HT",
+      "type": "Double"
+    },
+    {
+      "name": "TAUX_TVA",
+      "type": "Double"
+    },
+    {
+      "name": "TOT_COUTS",
+      "type": "Double"
+    },
+    {
+      "name": "TOT_COUTS_MOYENS",
+      "type": "Double"
+    },
+    {
+      "name": "Catégorie 1",
+      "type": "String"
+    },
+    {
+      "name": "COLLECTION",
+      "type": "String"
+    }
+  ],
+  "OpenOrders": [
+    {
+      "name": "Adresse de destination",
+      "type": "String"
+    },
+    {
+      "name": "Code client",
+      "type": "String"
+    },
+    {
+      "name": "Code-barres",
+      "type": "String"
+    },
+    {
+      "name": "Date Commande",
+      "type": "DateTime"
+    },
+    {
+      "name": "Date de disponibilité",
+      "type": "DateTime"
+    },
+    {
+      "name": "Demande",
+      "type": "Double"
+    },
+    {
+      "name": "Département",
+      "type": "String"
+    },
+    {
+      "name": "Editeur",
+      "type": "String"
+    },
+    {
+      "name": "En Stock",
+      "type": "Double"
+    },
+    {
+      "name": "Prix de vente",
+      "type": "Double"
+    },
+    {
+      "name": "Quantité",
+      "type": "Double"
+    },
+    {
+      "name": "Réservé par",
+      "type": "String"
+    },
+    {
+      "name": "Transfert",
+      "type": "String"
+    },
+    {
+      "name": "Valeur",
+      "type": "Double"
+    },
+    {
+      "name": "Collection",
+      "type": "String"
+    },
+    {
+      "name": "Statut",
+      "type": "String"
+    },
+    {
+      "name": "Statut_Source",
+      "type": "String"
+    },
+    {
+      "name": "Statut_Code",
+      "type": "String"
+    }
+  ],
+  "Inventory": [
+    {
+      "name": "Catégorie de produits",
+      "type": "String"
+    },
+    {
+      "name": "Quantité disponible",
+      "type": "Double"
+    },
+    {
+      "name": "Valeur",
+      "type": "Double"
+    },
+    {
+      "name": "Produit/Genre pour facturation",
+      "type": "String"
+    },
+    {
+      "name": "Quantité inventoriée",
+      "type": "Double"
+    },
+    {
+      "name": "Emplacement_1",
+      "type": "String"
+    },
+    {
+      "name": "Produit/Code-barres",
+      "type": "String"
+    },
+    {
+      "name": "Produit",
+      "type": "String"
+    },
+    {
+      "name": "Emplacement_2",
+      "type": "String"
+    },
+    {
+      "name": "Quantité réservée",
+      "type": "Double"
+    },
+    {
+      "name": "Date d'entrée",
+      "type": "DateTime"
+    },
+    {
+      "name": "Produit/Prix de vente_1",
+      "type": "Double"
+    },
+    {
+      "name": "Produit/Prix de vente_2",
+      "type": "Double"
+    },
+    {
+      "name": "Produit/Coût",
+      "type": "Double"
+    },
+    {
+      "name": "Produit/Fournisseurs",
+      "type": "String"
+    },
+    {
+      "name": "Produit/Editeur",
+      "type": "String"
+    },
+    {
+      "name": "Produit/Département",
+      "type": "String"
+    },
+    {
+      "name": "Produit/ID",
+      "type": "String"
+    },
+    {
+      "name": "Collection",
+      "type": "String"
+    }
+  ],
+  "Budget_2026": [
+    {
+      "name": "DEPARTEMENT",
+      "type": "String"
+    },
+    {
+      "name": "MOIS",
+      "type": "String"
+    },
+    {
+      "name": "BUDGET",
+      "type": "Double"
+    },
+    {
+      "name": "NUMERO_DU_MOIS",
+      "type": "Int64"
+    },
+    {
+      "name": "CATEGORIE",
+      "type": "String"
+    }
+  ],
+  "SalesRepBudget": [
+    {
+      "name": "DEPARTEMENT",
+      "type": "String"
+    },
+    {
+      "name": "COMMERCIAL",
+      "type": "String"
+    },
+    {
+      "name": "BUDGET",
+      "type": "Double"
+    },
+    {
+      "name": "CATEGORIE",
+      "type": "String"
+    }
+  ]
+}

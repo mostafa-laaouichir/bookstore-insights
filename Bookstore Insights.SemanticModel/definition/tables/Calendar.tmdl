@@ -1,0 +1,104 @@
+table Calendar
+	lineageTag: 57f10af2-f70d-4706-a2fa-910c43f09dbc
+
+	column Date
+		formatString: General Date
+		lineageTag: ff5904d7-2dad-491d-a9c4-860a69f36dfb
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		variation Variation
+			isDefault
+			relationship: f012bfb4-12d7-4b17-9697-038e3e782ada
+			defaultHierarchy: LocalDateTable_84b9bb51-fddb-4bef-ac29-d3b0a6b75c6e.'Hiérarchie de dates'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Année
+		formatString: 0
+		lineageTag: 1ab9183f-6aed-48a1-9ebb-1fa22be313d4
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Année]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mois
+		formatString: 0
+		lineageTag: e2c0ecfa-724e-42aa-8008-c5b3216fef7a
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Mois]
+
+		annotation SummarizationSetBy = Automatic
+
+	column FinDeMois
+		formatString: General Date
+		lineageTag: 8f842de5-7a52-4c40-b4d5-26ecde009999
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [FinDeMois]
+
+		variation Variation
+			isDefault
+			relationship: 7d3ecf08-4db5-4287-9f03-a4a42e0d236a
+			defaultHierarchy: LocalDateTable_4fb55c5b-f6d2-42f5-b4d6-8f141218b2ea.'Hiérarchie de dates'
+
+		annotation SummarizationSetBy = Automatic
+
+	column NuméroSemaine
+		formatString: 0
+		lineageTag: b34100ec-7888-4177-b01c-da5157b123c0
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [NuméroSemaine]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mois lettre' =
+			
+			SWITCH(
+			    MONTH('Calendar'[Date]),
+			    1, "J",
+			    2, "F",
+			    3, "M",
+			    4, "A",
+			    5, "M" & UNICHAR(8201), // Second Occurrence
+			    6, "J" & UNICHAR(8202), // Second Occurrence
+			    7, "J" & UNICHAR(8201), // Third Occurrence
+			    8, "A" & UNICHAR(8201), // Second Occurrence
+			    9, "S",
+			    10, "O",
+			    11, "N",
+			    12, "D"
+			)
+		lineageTag: 02053823-0517-4d51-a0d7-976649af6327
+		summarizeBy: none
+		sortByColumn: Mois
+
+		annotation SummarizationSetBy = Automatic
+
+	column Semaine
+		lineageTag: 16e94417-4b8a-41d2-b127-fb3580e479aa
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Semaine]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Calendar = calculated
+		mode: import
+		source =
+				
+				ADDCOLUMNS(
+				    CALENDAR(DATE(2024,1,1), DATE(2026,12,31)),
+				    "Année", YEAR([Date]),
+				    "Mois", MONTH([Date]),
+				    "FinDeMois", EOMONTH([Date], 0),
+				    "NuméroSemaine", WEEKNUM([Date], 2),
+				    "Semaine", "S" & FORMAT(WEEKNUM([Date], 2), "00")
+				)
+
+	annotation PBI_Id = 0f15764b12354ccc8067bf7d65bb1dd5
+

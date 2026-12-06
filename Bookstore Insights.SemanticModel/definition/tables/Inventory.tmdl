@@ -1,0 +1,234 @@
+table Inventory
+	lineageTag: 8c515064-afff-4cbb-a390-eb8ec7ed1e88
+
+	column 'Catégorie de produits'
+		dataType: string
+		lineageTag: 25a47271-e594-455c-8e20-e5d2af79a3fa
+		summarizeBy: none
+		sourceColumn: Catégorie de produits
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Quantité disponible'
+		dataType: double
+		lineageTag: 7dd60eaa-eaf7-4908-ae4e-ce239b005382
+		summarizeBy: sum
+		sourceColumn: Quantité disponible
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Valeur
+		dataType: double
+		lineageTag: 27551ab9-8cf6-481f-bf69-5e4bfd073e4a
+		summarizeBy: sum
+		sourceColumn: Valeur
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Produit/Genre pour facturation'
+		dataType: string
+		lineageTag: e246a174-5d10-45f2-8e7d-c93be9017012
+		summarizeBy: none
+		sourceColumn: Produit/Genre pour facturation
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Quantité inventoriée'
+		dataType: double
+		lineageTag: b68fe372-bc09-46df-9190-60c684bef53a
+		summarizeBy: sum
+		sourceColumn: Quantité inventoriée
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Emplacement_1
+		dataType: string
+		lineageTag: cd5cb8b8-8c8c-4025-b39f-dccddc3bde9c
+		summarizeBy: none
+		sourceColumn: Emplacement_1
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Produit/Code-barres
+		dataType: string
+		lineageTag: b0644066-37a5-4895-b0bd-2c23ef0204ca
+		summarizeBy: none
+		sourceColumn: Produit/Code-barres
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Produit
+		dataType: string
+		lineageTag: 854151e5-ac33-4b6e-bf72-b46e4f9ab561
+		summarizeBy: none
+		sourceColumn: Produit
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Emplacement_2
+		dataType: string
+		lineageTag: 7db6cd6c-e348-4a45-b8fe-8620a22b1e87
+		summarizeBy: none
+		sourceColumn: Emplacement_2
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Quantité réservée'
+		dataType: double
+		lineageTag: d1e8c4ab-9cb2-4144-bcd5-370f213bdb2c
+		summarizeBy: sum
+		sourceColumn: Quantité réservée
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Date d''entrée'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: c060af19-b71c-4141-a4e4-7a42bdf01cdb
+		summarizeBy: none
+		sourceColumn: Date d'entrée
+
+		variation Variation
+			isDefault
+			relationship: c21b1c5e-da65-48c3-8163-1a31ac5766e1
+			defaultHierarchy: LocalDateTable_b99e46e5-5e86-4596-978e-d1b4930f8c3a.'Hiérarchie de dates'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Produit/Prix de vente_1'
+		dataType: double
+		lineageTag: d985bcfb-66e5-45e7-8652-b2bd33911e9c
+		summarizeBy: sum
+		sourceColumn: Produit/Prix de vente_1
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Produit/Prix de vente_2'
+		dataType: double
+		lineageTag: f80ac347-8492-40f8-8a46-41d0334a30c0
+		summarizeBy: sum
+		sourceColumn: Produit/Prix de vente_2
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Produit/Coût
+		dataType: double
+		lineageTag: 5fdbfaa6-92cd-4d49-a782-ddd1cec9dd1b
+		summarizeBy: sum
+		sourceColumn: Produit/Coût
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Produit/Fournisseurs
+		dataType: string
+		lineageTag: 28433319-6caa-476d-9bac-8d0ecef44789
+		summarizeBy: none
+		sourceColumn: Produit/Fournisseurs
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Produit/Editeur
+		dataType: string
+		lineageTag: 85c51d9a-2016-469c-b5ec-987dde3d2862
+		summarizeBy: none
+		sourceColumn: Produit/Editeur
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Produit/Département
+		dataType: string
+		lineageTag: 71f3acaf-ea22-41ab-9651-6d383864d831
+		summarizeBy: none
+		sourceColumn: Produit/Département
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Produit/ID
+		dataType: string
+		lineageTag: 4cee1798-16d1-444e-a0b1-d436b7c06267
+		summarizeBy: none
+		sourceColumn: Produit/ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Collection
+		dataType: string
+		lineageTag: d9fa1982-e291-46f8-afaf-d2eb27863ebb
+		summarizeBy: none
+		sourceColumn: Collection
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product label (English)' =
+			VAR Label = 'Inventory'[Produit]
+			VAR Kind = UPPER(COALESCE('Inventory'[Catégorie de produits], ""))
+			VAR Prefix = SWITCH(TRUE(), CONTAINSSTRING(Kind, "NOTEBOOK") || CONTAINSSTRING(Kind, "CAHIER"), "Notebook ", CONTAINSSTRING(Kind, "PENS") || CONTAINSSTRING(Kind, "STYLO"), "Pen ", BLANK())
+			RETURN IF(NOT ISBLANK(Prefix) && LEFT(Label, 5) = "Book ", Prefix & MID(Label, 6, LEN(Label)), Label)
+		dataType: string
+		lineageTag: 1bf94d9c-42f4-5c50-8bc4-8f8b6569451e
+		summarizeBy: none
+
+	partition Inventory = m
+		mode: import
+		source =
+				let
+				    Payload = Text.Combine({"tVxZbxs5Ev4rgp92AbnBquL5mGMwM9jMsckAeRjMgxL3JkIUKSvLM7v767eKciyK7CZbdgdiJ7Dasuqru4rF/v33q5e7z/3tYf1+8eb9x91u8263+3R7tVRL1anlVfbe1Yt+e9ivNou3q33/cXd3218tr57/4/rldz/9cq2UAv7xzeHuZr1bPNsfbhfXi1f9n/1mIe//tFpvF69X7z/FP4QK7bUy1+iulg5lke+8X179vNsfPm7W237x/PitA+8Mk3z16+tfXg5QcfXHcgwlGAVLT6igMz5DC85BEzCOAMZzwOgeIIdrMFdL72Rp24V5IONkyKTd0mkbOswBk9VNvDSCl87xgvsK113LZ8jLQtUZnAUuTZewx7AE8EChUzpDjNb6JmQ9AlmfQ/YUvmLGa7D8BsrSOjJ6Bsx6Omar3NIoCr7DXKk9ta2Y9fPqVX849PvFb/vVejNqx4j0FbO+JnW1NCALXWf0LJgLSiqoEQGXoLwKujOloEMTth2FnVmzNu4EGz07MCNLK/neGVAXhFT1W/mlZ9AUXUkubGqidqOoM5tGc/LawMrogyztO2VnQV0QUpV1wCUbL6MujRpD24/5UdSZWeNX0HQtFsh6zQtDB/OALuioidoZtbSeHHY2Bw3eYhN0EA/yab1htD+stjfy0THLBngAbqO02VHyItu5eTz4AC01eYM3S9DML9sVYUuZJnRQFeiZdXubWLd8kL+alzZdmAP5ECk1oaOxbGekKfrUTOim6dUAKsgzC7cqcedijzOb+BAtNehKwolFazrKkYM2TeRYQZ5ZuXiMNF8JIEuzmc8Sx4ZIqQIHWBJZ4zooAjhA06cDnb7u7W7/6fbj7suooSvMQriVRarDeaAP0FKBrhHFzjmE58WHNs3EBXQFd56R+6+w4Ro54HL6z4ugo1n82xAp1SjO8cR7zqfKOoSLE9dEbirI8zjOJc89dH+NfNODLHYwbh6JD9BSk7gjSVR86FwG3Ia2jdsK7jySIyY1GN/UQRbaTs/j3QZoqaYwJB4Ggi2AY3TEDeSSLv189/kdZw6vVu/GzJscJnrOkiEjC/xMweycihpcyz4NlHPKRRM7D+FgbROwHwac2bUxJnHlDNiSLGKHMo9h+6mIwbCntmjIdUXgNrat2mEYb2bNBk9wkYXPNsyLi90wj1KHqXA1KC4RrIdSvMY01RnVMNrMhkFT4rukCLGyNNvwLL4rI6MmXQhKMNvSbzGRTeliTIXer/vt+75mv6hNkoez7JmVvNB3dhZ1zumoxijHMdIo1F3IJYzONGsuxBHIef7tbGLBXnyYLAgz9cpyOiqQPUcGIu1MZ/OoHHwbMI0Azptl5E8yFsAzu6ycjgrgR3V9UY/gzIxXJZ6KYyW7QCvBqINZQOrpiuxYmlw6sasq+kSAbVcl+c132w+b9e3HxQ+7/fp/u+1oh4xO4YiTDjd3q2iQlmplgYGNCbiy8UVQQtdWaVvDnqfYhe+at3kySEyt862sYucc2APELkaWglAzBZG9inH0mVWfvBhdSxT10qbjbHemFvggLbX8S5llQKdK5EjN9on0OMeB53m2S/rgavaMZJCWahrGhax12mCniwap9c3+P0oG9HL9YX3gX/lp9anfjxo7WJ1AN/NDL0mpA0fJ/60XD5tvEDQzFOkFjOHOIzYlnWEWDydpvLiWxVlUfYCSmqKTYStXpFEVrUKkdmuYYBx3ZuJan3y7OCOvZHEhPQ/skpCatMkEzgzJmiKogXVtaeM46sy+CWxSUkrHKMgi6PwsWj5ASjUP92FpLcn2Xo6b2i0jiiJdb1aL1faG8e7GbRsSYcPsLcKCkApmo2U7VfYB8hjudNOfkR5DnIdvpZK9D74ZjCwD0o2dAXBORzVt4VSCK/sw1AQH1WyPkRnDnFm0xcSBC2SSZdRcniyno4Y5AEm+Zowut3tQq7Yjs2OgM4PWARJBS9gKsjR2dh6Dzgmpb9drrugNV/S+iNZBtbVb0qI3h93+v4uf1v8ZM2avz5u//DMvbTqaB/AZEVW9FhfiglIxJc68l26L2A+izQ3ZJPFZXBeLlRdXXnYe1+UnwsUgm3jB29i8yNLv5k4WhUGwmQVjKtow+6DNORG1YsOb2Lnn5CvXY+l4N7BqNYg1HznxWaY9r92eE1GPwYrjQiDqdLFfhbopWX3MdG7f7/7s+cukeS6fHrNeG5KSWlqeTpY+jnDNAHuYmppea8uMRxc3ULK+WDM2aayDz4yZ4CTzmHzN2w8coaa+NY9Lp9hvd67It7HdTtFUx5/n3EkaJjsuMyefI9TU2/xMgrYygFN0k0wz8da6Dj8zeUtpW8GJM5GFHLrmUf5hcmqOjrQYOdli1kyHZvqtY0LUr252fy1e83+14trYJIrR/MhLUqojdlbGChG0K3Aj2TZwOw48s3gbUpU3s3eSBkiZu0Os3TjazL5V0jKEWGLzQurcPOZdElJNwT3JUAx718KzBd1G7cdR5/MnJhmYlQ2KmQdmB0iJuH/8/IX/Un9TbE2TVM8O7MB4HbXHonWI8L5smL79+uZDH3Gv9tv19sPiTb9f97eFeaebINJEAmXjZVycREn/2lXx4zCOB/Q5ORXsQofzHgb64+3xaKPauPPkPPFqxVTlU0AXtNRAO2QfzpF8YAreNzMYA23UmZVDNkvKjjReMur1RGEX1FRwO2ayVY5daSFtB82uuME27jx8n3Rc+tjA7JbLm7hp/iTYOTFV++ZiCK01vpyUJpm0bAGnNnCTlyrJroCK0E28PMn++ZOQ59TUkBtpDjvyDmKtn29it2Wu29BtZuEqmTuSPhqAi5elWBs+CXtOTg27UqJtGByWZz9QUbO3YkSmL/qblcxGbCf4dFKnWlya+EAhXs5E73b6U1fZDw3Q53TU/BpwXNXe3h8tygpT04xjxrYQZ978NEdqY/fh7GTTo/HayXhljBBkrwu7Qrt1++SHcS28eb8UksFZydcgZg7E7rPz+ATIbipk4xRXvypA",
+				"KWHXnqIzvgU4H0AiSvpLOtviezRcP1nChk1XduqVKlMzMLrtwEILcea5IdnTlBMQYCheHjv7FAmHyZAV89w6c+81MiOmZnfJqhbiwmGnNbaN89jxMro7jjk9DnJGSIT8YrfvFy/u9vv1+7vN3ecYLXBpFJeWUmaVtwmbVmzFDWefZNQPrYV8xCz4JD5JS0HJQugmllwFkQ+ABwgZQ81q5pA4IYlzVeV9ajpri3XYmas+HVE0x6GrS5vi47AHCBkVtpb63oVuELVr52KW6qgzh+1s0j+Ukw5apic5OES+Pw32ACXDsJ2Utt7gsbosbvv2MLDVddS51z5N+98PBYMswi48GfUAJcOowTJaa72NpzKHVLxt2aYOO3Pd+lRcHjvlM8IeoGREx0Gm7TTJnP0QbNNulllbh535bwrJkRYps2aEPUDJMGzr4uioctGfFLeDb0Zq6+qoXZ5s58K+dIp0HPUAJSM6rkHGC0NsWw1YQLPGsL4O2mexKzmqF70ZyOLsd+pQxjjmAUIi5u/7bS/0P/+agTjgtN+iiyPo+V0HbciSCT0TiJubxe5fC9lx46wkM2WdNgj18dyWXIazoon974y2B6Ty/dIUlIzo9W43CPO+7Vu828DmJOX57WNk4prv3jcfz7GpZBczSIqN8eISYurJ+RFk8dtbyJAL4njizvk4G5nfNu3xSCd5zneyYXKz+u/iYfckU1Uyyc4dPWI4cAwlTEApYxXGoImxJ1dSoGaPz0lO85A3/7b70B8+5nIkoFP1Kw/hCEqW9lMTyTGAOAEgBB/kHJm9Z2guRhuahYKje2X95926Pyxerd/tV7kUHSTPLonayjFWLo7qaqLPGYNJU2BaZrI33ti4I5KjBNd0N04Slp/7v06zs+fniaw5FT8yG+NIFnNVTwwjY/D0FHhc+fM/HHG07Kbmd8k3qwBn7oV4HFz4frW/6beZnmLStJCHLYCciOPL4dRTcWMYzQSMpLyojLccJqmUIVtRc5/BSRrybLt4dtisbiVm/HjTr/KIkRxwleF7VhdeGp6spnYI47HgXby5+/JlIyX19eLn3aFPm4tASh0nU/Lf/dvDry4Xv/bb2zgm9uvqS7//exwvaBtuPIV4/0cWzzR/++u7TX+TFQEGMtMFWSZmhQ/e+81hdVjvtkf3PfxuFesDm1z6efmF2wmMEtmjlhLhNCE1mVGh2e5yvmDUm3/f8a9mrDLJo2xkNxJBFkDcnJmfVf4RrAKtDUcXnzziZiKjwLQLLRcKRv26Yf6cs8knR00lon9bhQqP4JI8CMihplgDXMQl1zY7rwomvV3f9IO257OnDMgWiFuGuAEyO6siYRfbnpL2j0U8TnRfZnuhfUTfwxm3zLCT8icndTwlh3KQgsNFDL/zcwoeY3rEem5c8iSWqZanm40djwWXBj0UJFmK+HJUsiAe+ZifS/gYLgUj1beSDc6LfblvP67KU8GpARcVINlyFsNDlAXH7ZL5OUWP4BQpLrEIPcLFvpw/2maULhg15qbc+Ubtt1Uq/QhWGZll5hokmbOdyCnbntrxJmXU8zEPlewHyfFTOaXAJUKMMPMzyTzKPwXO5T2n1xenBh6aqYG3BZcGPZSGpN6PD1Pil45zHvOzyT6GTVJrGc8ZFFyalAOX2U0+uYJPA/4p6Vr641MTvyGXHpOSay+PYgIXy+2LmGTaE0TeFzwac02nue/7BEomtpY2nmmdn1OTM3JBLfUBp0w+WIyzuJeFugnjhF5SX/7k4vnmTvZvVWcWnz9n7bXTBCUd22v8ojiS/jT2HBE+cOYsC3+7Xx+4DG7whmipjaE4EHFhGgBN3gSV88YVvLEuna2UhwDxC2KJOSdvgrqUN5xuL608pfRSzuj2dnCAB8YwE0a05nSUhOLJqG/EGLiUMXGERunTo2UmZ9jNDeOABV9KjYFkZE2CfOCXjkcsZuULXsqXs+nziTxpRvRA9xx53d+M6EkyyCZF2TdiB13sWxSEpSPjTmOcU12Lw7am6IwvpZ64U/h28VHehl8oajsrY/TFjJEzj1YZf3GNir79aIRg7hnz/b7nf4dVxpyezIVxN0TzC2OuNStvzKW80U4m3NOnsE11ur5ZvgdbcKZUmnQWg76Zz7WDfPnj/w=="}),
+				    Rows = Json.Document(Binary.Decompress(Binary.FromText(Payload, BinaryEncoding.Base64), Compression.Deflate)),
+				    Source = Table.FromRows(Rows, {"Catégorie de produits", "Quantité disponible", "Valeur", "Produit/Genre pour facturation", "Quantité inventoriée", "Emplacement_1", "Produit/Code-barres", "Produit", "Emplacement_2", "Quantité réservée", "Date d'entrée", "Produit/Prix de vente_1", "Produit/Prix de vente_2", "Produit/Coût", "Produit/Fournisseurs", "Produit/Editeur", "Produit/Département", "Produit/ID", "Collection"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"Catégorie de produits", type text}, {"Quantité disponible", type number}, {"Valeur", type number}, {"Produit/Genre pour facturation", type text}, {"Quantité inventoriée", type number}, {"Emplacement_1", type text}, {"Produit/Code-barres", type text}, {"Produit", type text}, {"Emplacement_2", type text}, {"Quantité réservée", type number}, {"Date d'entrée", type datetime}, {"Produit/Prix de vente_1", type number}, {"Produit/Prix de vente_2", type number}, {"Produit/Coût", type number}, {"Produit/Fournisseurs", type text}, {"Produit/Editeur", type text}, {"Produit/Département", type text}, {"Produit/ID", type text}, {"Collection", type text}}, "en-US")
+				in
+				    Typed
+

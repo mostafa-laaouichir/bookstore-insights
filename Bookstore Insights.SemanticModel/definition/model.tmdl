@@ -1,0 +1,37 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Sales_2026","OpenOrders","Inventory","Budget_2026","SalesRepBudget","Sales_2025"]
+
+annotation PBI_ProTooling = ["DevMode","DaxQueryView_Desktop"]
+
+ref table Sales_2026
+ref table DateTableTemplate_cd4774ec-f950-4fe7-b0d3-e22bb14f2bd5
+ref table OpenOrders
+ref table LocalDateTable_780ffb0c-23f3-4f78-9157-6ffd53a501f5
+ref table Inventory
+ref table Budget_2026
+ref table SalesRepBudget
+ref table Sales_2025
+ref table Calendar
+ref table ReportMeasures
+ref table LocalDateTable_84b9bb51-fddb-4bef-ac29-d3b0a6b75c6e
+ref table LocalDateTable_4fb55c5b-f6d2-42f5-b4d6-8f141218b2ea
+ref table PeriodSelector
+ref table SalesRepresentatives
+ref table Products
+ref table LocalDateTable_28fff065-fd92-4a4f-800e-868aae06a5a8
+ref table LocalDateTable_b99e46e5-5e86-4596-978e-d1b4930f8c3a
+ref table CustomerSegments
+ref table Collections
+
+ref cultureInfo fr-FR
+ref cultureInfo en-US
+

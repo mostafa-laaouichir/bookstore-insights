@@ -1,0 +1,28 @@
+table CustomerSegments
+	lineageTag: bfd4b7f1-3485-4e43-9639-7aa62e870d1d
+
+	column Segment
+		lineageTag: 9b50a8b0-b25e-4c82-93f5-286bc647fb95
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Segment]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition CustomerSegments = calculated
+		mode: import
+		source = ```
+				
+				FILTER(
+				    DISTINCT(
+				        SELECTCOLUMNS(
+				            'Sales_2026', 
+				            "Segment", 'Sales_2026'[Segment (English)]
+				        )
+				    ),
+				    NOT ISBLANK([Segment]) && [Segment] <> ""
+				)
+				```
+
+	annotation PBI_Id = 4cf20f9885d24e10a1d71e13f461cade
+

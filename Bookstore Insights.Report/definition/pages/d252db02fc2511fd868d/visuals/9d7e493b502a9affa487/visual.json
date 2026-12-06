@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "9d7e493b502a9affa487",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 1000,
+    "height": 244.2857142857143,
+    "width": 762.8571428571429,
+    "tabOrder": 26000
+  },
+  "visualGroup": {
+    "displayName": "Evolution du CA",
+    "groupMode": "ScaleMode"
+  },
+  "parentGroupName": "64b3c7b6f8b823f7df0c",
+  "isHidden": true
+}

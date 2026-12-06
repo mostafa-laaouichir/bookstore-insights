@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "extractRows": {
+    "Sales_2026": 3763,
+    "Sales_2025": 4765,
+    "OpenOrders": 64,
+    "Inventory": 96,
+    "Budget_2026": 72,
+    "SalesRepBudget": 42
+  },
+  "embeddedPayloadsMatchCsv": true,
+  "reportJsonParses": true,
+  "pages": 7,
+  "liveSqlConnections": 0,
+  "independentCsvTotals": {
+    "revenue": 54558217.85,
+    "units": 1044490.0,
+    "customersServed": 152,
+    "previousYearRevenueToDate": 43118224.86,
+    "previousYearRevenueThroughReportingMonth": 44055070.37,
+    "budgetToDate": 65750293.69,
+    "inventoryValue": 5375482.38,
+    "openOrderValue": 1354621.0
+  },
+  "productKeysAndSupplyLabels": "passed"
+}

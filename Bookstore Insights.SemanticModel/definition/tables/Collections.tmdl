@@ -1,0 +1,83 @@
+table Collections
+	lineageTag: 5df9d124-3858-42fd-8874-a4c26a7a8e27
+
+	column CodeBarre
+		lineageTag: 484e3f13-86af-48fb-ba62-6437d5a9aee3
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [CodeBarre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Titre
+		lineageTag: a1cfb221-94ff-4b20-916e-e4ff481d4550
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Titre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Collection
+		lineageTag: 2e7675b9-eff7-4258-8485-09cc33a50827
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Collection]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Collections = calculated
+		mode: import
+		source =
+				DATATABLE("CodeBarre", STRING, "Titre", STRING, "Collection", STRING, {
+				{"BK-DEMO-0001", "Studio Arts - Level 1", "Studio Arts"},
+				{"BK-DEMO-0002", "Studio Arts - Level 2", "Studio Arts"},
+				{"BK-DEMO-0003", "Studio Arts - Level 3", "Studio Arts"},
+				{"BK-DEMO-0004", "Studio Arts - Level 4", "Studio Arts"},
+				{"BK-DEMO-0005", "Letter Trails - Level 1", "Letter Trails"},
+				{"BK-DEMO-0006", "Letter Trails - Level 2", "Letter Trails"},
+				{"BK-DEMO-0007", "Letter Trails - Level 3", "Letter Trails"},
+				{"BK-DEMO-0008", "Letter Trails - Level 4", "Letter Trails"},
+				{"BK-DEMO-0009", "Skills Handbook - Level 1", "Skills Handbook"},
+				{"BK-DEMO-0010", "Skills Handbook - Level 2", "Skills Handbook"},
+				{"BK-DEMO-0011", "Skills Handbook - Level 3", "Skills Handbook"},
+				{"BK-DEMO-0012", "Skills Handbook - Level 4", "Skills Handbook"},
+				{"BK-DEMO-0013", "Skills Workshop - Level 1", "Skills Workshop"},
+				{"BK-DEMO-0014", "Skills Workshop - Level 2", "Skills Workshop"},
+				{"BK-DEMO-0015", "Skills Workshop - Level 3", "Skills Workshop"},
+				{"BK-DEMO-0016", "Skills Workshop - Level 4", "Skills Workshop"},
+				{"BK-DEMO-0017", "Number Lab - Level 1", "Number Lab"},
+				{"BK-DEMO-0018", "Number Lab - Level 2", "Number Lab"},
+				{"BK-DEMO-0019", "Number Lab - Level 3", "Number Lab"},
+				{"BK-DEMO-0020", "Number Lab - Level 4", "Number Lab"},
+				{"BK-DEMO-0021", "Science Lab - Level 1", "Science Lab"},
+				{"BK-DEMO-0022", "Science Lab - Level 2", "Science Lab"},
+				{"BK-DEMO-0023", "Science Lab - Level 3", "Science Lab"},
+				{"BK-DEMO-0024", "Science Lab - Level 4", "Science Lab"},
+				{"BK-DEMO-0025", "English Horizons - Level 1", "English Horizons"},
+				{"BK-DEMO-0026", "English Horizons - Level 2", "English Horizons"},
+				{"BK-DEMO-0027", "English Horizons - Level 3", "English Horizons"},
+				{"BK-DEMO-0028", "English Horizons - Level 4", "English Horizons"},
+				{"BK-DEMO-0029", "Digital Makers - Level 1", "Digital Makers"},
+				{"BK-DEMO-0030", "Digital Makers - Level 2", "Digital Makers"},
+				{"BK-DEMO-0031", "Digital Makers - Level 3", "Digital Makers"},
+				{"BK-DEMO-0032", "Digital Makers - Level 4", "Digital Makers"},
+				{"BK-DEMO-0033", "Mila and Leo - Level 1", "Mila and Leo"},
+				{"BK-DEMO-0034", "Mila and Leo - Level 2", "Mila and Leo"},
+				{"BK-DEMO-0035", "Mila and Leo - Level 3", "Mila and Leo"},
+				{"BK-DEMO-0036", "Mila and Leo - Level 4", "Mila and Leo"},
+				{"BK-DEMO-0037", "Story Mix - Level 1", "Story Mix"},
+				{"BK-DEMO-0038", "Story Mix - Level 2", "Story Mix"},
+				{"BK-DEMO-0039", "Story Mix - Level 3", "Story Mix"},
+				{"BK-DEMO-0040", "Story Mix - Level 4", "Story Mix"},
+				{"BK-DEMO-0041", "Discovery Workbook - Level 1", "Discovery Workbook"},
+				{"BK-DEMO-0042", "Discovery Workbook - Level 2", "Discovery Workbook"},
+				{"BK-DEMO-0043", "Discovery Workbook - Level 3", "Discovery Workbook"},
+				{"BK-DEMO-0044", "Discovery Workbook - Level 4", "Discovery Workbook"},
+				{"BK-DEMO-0045", "Meadow Readers - Level 1", "Meadow Readers"},
+				{"BK-DEMO-0046", "Meadow Readers - Level 2", "Meadow Readers"},
+				{"BK-DEMO-0047", "Meadow Readers - Level 3", "Meadow Readers"},
+				{"BK-DEMO-0048", "Meadow Readers - Level 4", "Meadow Readers"}
+				})
+
+	annotation PBI_Id = 9bb40fc0ca4a446c988444843f2edb64
+
