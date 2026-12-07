@@ -89,3 +89,44 @@ Screenshots and the PDF represent selected default views. They do not reproduce 
 ## Limitations
 
 This is a portfolio demonstration with one fixed reporting scenario. It does not include production refresh scheduling, row-level security, deployment pipelines or a live Power BI Service deployment. No actual business result or productivity improvement is claimed.
+
+
+## Open the project
+
+1. Download and extract the [latest release](https://github.com/mostafa-laaouichir/bookstore-insights/releases/latest).
+2. Keep `Bookstore Insights.pbip` beside its `.Report` and `.SemanticModel` folders.
+3. Open the `.pbip` file in a current version of **Power BI Desktop** with Power BI Project support.
+4. Select **Home > Refresh** to load the embedded demo data. No SQL Server, local source path or credentials are required.
+5. Start on **Welcome** and use **Explore dashboard** or the page tabs. In Desktop authoring mode, native navigation buttons use **Ctrl+click**.
+
+The report uses the **HTML Content** custom visual. Power BI may need internet access to retrieve that visual. If your environment blocks custom visuals, the PNG gallery and PDF provide a static alternative.
+
+## Reproduce the demo
+
+```bash
+python scripts/generate_demo.py
+python scripts/validate_project.py
+```
+
+The generator rewrites the six CSV extracts, demo catalog, embedded Power Query payloads and expected totals. Refresh Power BI after regeneration. The model reads its embedded payloads; editing a CSV alone will not change the report.
+
+See the [methodology and data dictionary](methodology.md), [expected demo totals](../checks/synthetic-data-validation.json) and [repeatable DAX checks](../checks/model-smoke-test.dax).
+
+## Project structure
+
+```text
+Bookstore Insights.pbip              Power BI project entry point
+Bookstore Insights.Report/           Page layouts, bookmarks and visual bindings
+Bookstore Insights.SemanticModel/    TMDL model, DAX and embedded Power Query data
+data/                               Synthetic CSV extracts, catalog and schema
+scripts/                            Reproducible generation and validation
+checks/                             Expected totals and model checks
+docs/                               Screenshots, PDF and methodology
+```
+
+Report design and implementation by **Mostafa Laaouichir**. Third-party components are identified in [THIRD_PARTY_NOTICES.txt](../THIRD_PARTY_NOTICES.txt).
+
+
+## Case-study evidence
+
+[Business findings](analysis.md) · [Actual relationship diagram](data-model.md) · [Read-only analysis script](../scripts/analyze_portfolio.py) · [Recorded findings](../checks/portfolio-insights.json)

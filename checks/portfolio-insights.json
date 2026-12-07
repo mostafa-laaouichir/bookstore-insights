@@ -1,0 +1,43 @@
+{
+  "classification": "synthetic demonstration; no measured business impact",
+  "cutoff": "2026-10-06",
+  "budgetBasis": "full monthly budgets January through October; not daily prorata",
+  "metrics": {
+    "revenueMad": 54558217.85,
+    "budgetMad": 65750293.69,
+    "budgetAttainmentPct": 82.977907,
+    "budgetRemainingMad": 11192075.84,
+    "julyToSeptemberRevenueMad": 36925777.14,
+    "julyToSeptemberSharePct": 67.681421,
+    "inventoryAtCostMad": 5375482.38,
+    "openOrderSellingValueMad": 1354621.0,
+    "openOrderProductsWithNoAvailableStock": 3,
+    "openOrderValueWithNoAvailableStockMad": 60206.0
+  },
+  "monthlyRevenueMad": {
+    "2026-01": 1838876.83,
+    "2026-02": 2004891.93,
+    "2026-03": 2380559.28,
+    "2026-04": 2417756.99,
+    "2026-05": 3161659.81,
+    "2026-06": 4640703.06,
+    "2026-07": 12229442.43,
+    "2026-08": 14897807.93,
+    "2026-09": 9798526.78,
+    "2026-10": 1187992.81
+  },
+  "categoryRevenueMad": {
+    "Core Curriculum": 4049137.04,
+    "Domestic Schoolbooks": 28122551.72,
+    "General Books": 5700105.09,
+    "Imported Schoolbooks": 12719525.17,
+    "School Supplies - Notebooks": 3065542.87,
+    "School Supplies - Pens": 901355.96
+  },
+  "sourcesSha256": {
+    "Sales_2026.csv": "ec82574092e34a4673fde77c782ab7118d19d7dd43171934a6a235c1e83036e6",
+    "Budget_2026.csv": "95e297458d83c99682fb1845047c7c8d6a3cb01bee6c57e3fe7ade1e31528134",
+    "Inventory.csv": "5a3f3f72895ec6c5250e73fb808d8a50004387ec086fd20bfaa183ad34f8bd93",
+    "OpenOrders.csv": "7fd096871ac3f60367adb10619137966c2a107752ab27b4db41269982313fab9"
+  }
+}
