@@ -1825,7 +1825,7 @@ table ReportMeasures
 			    <div class='header-top'>
 			        <span class='title-main'>Sales performance</span>
 			        <span class='divider'>|</span>
-			        <span class='title-sub'>Bookstore Insights</span>
+			        <span class='title-sub'>FolioPulse</span>
 			    </div>
 			
 			    <div class='custom-msg'>
@@ -5096,7 +5096,7 @@ table ReportMeasures
 			    <div class='header-top'>
 			        <span class='title-main'>Sales performance</span>
 			        <span class='divider'>|</span>
-			        <span class='title-sub'>Bookstore Insights</span>
+			        <span class='title-sub'>FolioPulse</span>
 			    </div>
 			
 			    <div class='custom-msg'>
@@ -5228,7 +5228,7 @@ table ReportMeasures
 			<div class='guide-container'>
 			    <div class='guide-header'>
 			        <h2>User guide</h2>
-			        <p style='font-size: 10px; color: #718096; margin: 2px 0 0 0;'>Bookstore Insights</p>
+			        <p style='font-size: 10px; color: #718096; margin: 2px 0 0 0;'>FolioPulse</p>
 			    </div>
 			
 			    <div class='guide-intro'>
@@ -6650,7 +6650,7 @@ table ReportMeasures
 			</style>
 			<div class='welcome'>
 			 <div class='rail'></div>
-			 <div class='brand'><svg viewBox='0 0 40 40' fill='none' aria-label='Bookstore mark'><path d='M20 10C13 5 7 5 3 7v25c6-2 11-1 17 3 6-4 11-5 17-3V7c-5-2-11-1-17 3Z' stroke='#313847' stroke-width='2'/><path d='M20 10v25M7 10c4-1 7 0 10 2M24 12c4-2 7-2 10-2' stroke='#45A9A9' stroke-width='2'/></svg>Bookstore Insights<small>Welcome &middot; Sales &amp; inventory intelligence</small></div>
+			 <div class='brand'><svg viewBox='0 0 40 40' fill='none' aria-label='Bookstore mark'><path d='M20 10C13 5 7 5 3 7v25c6-2 11-1 17 3 6-4 11-5 17-3V7c-5-2-11-1-17 3Z' stroke='#313847' stroke-width='2'/><path d='M20 10v25M7 10c4-1 7 0 10 2M24 12c4-2 7-2 10-2' stroke='#45A9A9' stroke-width='2'/></svg>FolioPulse<small>Welcome &middot; Sales &amp; inventory intelligence</small></div>
 			 <div class='period'><span class='dot'></span>" &
 			_PeriodText &
 			"</div>
@@ -6680,7 +6680,7 @@ table ReportMeasures
 			 <div class='sections-label'>EXPLORE THE REPORT</div>
 			 <div class='sections'><div class='section'><span class='number'>01</span><b>Domestic Schoolbooks</b><p>Which collections and titles<br>drive domestic sales?<i>↗</i></p></div><div" &
 			" class='section'><span class='number'>02</span><b>School Supplies</b><p>How are notebooks and pens<br>performing?<i>↗</i></p></div><div class='section'><span class='number'>03</span><b>Customer Segments</b><p>Where is customer demand<br>creating value?<i>↗</i></p></div><div class='section'><span class='number'>04</span><b>Sales Team</b><p>Who is delivering results<br>against the budget?<i>↗</i></p></div><div class='section'><span class='number'>05</span><b>Publisher Analysis</b><p>How do the key publishers<br>compare?<i>↗</i></p></div></div>
-			 <div class='footer'><span>BOOKSTORE INSIGHTS · ENGLISH EDITION</span><span>Report &amp; design by Mostafa Laaouichir</span></div>
+			 <div class='footer'><span>FOLIOPULSE · ENGLISH EDITION</span><span>Report &amp; design by Mostafa Laaouichir</span></div>
 			</div>
 			"
 		displayFolder: 90 - HTML visuals
@@ -6695,7 +6695,7 @@ table ReportMeasures
 		displayFolder: 90 - HTML visuals
 		lineageTag: e6efc1d9-1423-48cd-a1ff-cf0abdde8043
 
-	measure 'Header - Overview' = SUBSTITUTE([Header Title Pro 1], ">Bookstore Insights</span>", ">Overview</span>")
+	measure 'Header - Overview' = SUBSTITUTE([Header Title Pro 1], ">FolioPulse</span>", ">Overview</span>")
 		displayFolder: 90 - HTML visuals
 		lineageTag: 0f22678a-147c-4d31-9c28-92b3ec321503
 

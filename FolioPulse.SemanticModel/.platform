@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "FolioPulse"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f938c7a1-6c7e-4d3b-b207-af9c7b82ae82"
+  }
+}

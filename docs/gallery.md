@@ -1,8 +1,8 @@
-# Bookstore Insights — dashboard gallery
+# FolioPulse — dashboard gallery
 
 [Executive summary](../README.md#executive-summary) · [Detailed findings](analysis.md) · [Technical methodology](methodology.md)
 
-![Bookstore Insights welcome page with reporting context and links to six analysis views](landing.png)
+![FolioPulse welcome page with reporting context and links to six analysis views](landing.png)
 
 Five selected views: Welcome (above), Overview, School Supplies, Segments and Sales Team.
 

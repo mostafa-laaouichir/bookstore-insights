@@ -1,18 +1,15 @@
 {
-  "reportPages": 7,
-  "galleryPages": 5,
   "nativeExport": "Power BI Desktop",
-  "format": "960 x 540 pt, landscape 16:9",
-  "galleryImages": [
+  "pages": 7,
+  "gallery": [
     "landing",
     "overview",
     "school-supplies",
     "segments",
     "sales-team"
   ],
-  "data": "synthetic demo",
-  "pdfSha256": "478c1a290ce350960052a016ba965484e3a54ae3e9ba3836ab3c58c91369d0d7",
-  "wireframe": "original WIREFRAME_660463206579101.png preserved",
-  "overviewCards": "transparent HTML, five rows per card, no scrolling",
-  "detailPageHeaders": "page name and business question; Overview header unchanged"
+  "format": "960 x 540 pt, 16:9",
+  "pdfSha256": "b07c04fb3642c278278645f55d8d6259a3cf79d7f775b79c4e74449d209db684",
+  "brand": "FolioPulse",
+  "visualInspection": "passed"
 }

@@ -17,7 +17,7 @@ def validate():
         counts[name] = len(rows)
         extracts[name] = rows
         assert len(rows) == expected['rows'][name], name
-        tmdl = (ROOT/'Bookstore Insights.SemanticModel/definition/tables'/f'{name}.tmdl').read_text(encoding='utf-8')
+        tmdl = (ROOT/'FolioPulse.SemanticModel/definition/tables'/f'{name}.tmdl').read_text(encoding='utf-8')
         payload = re.search(r'Payload = Text.Combine\(\{(.*?)\}\)', tmdl, re.S)[1]
         embedded = json.loads(zlib.decompress(base64.b64decode(''.join(re.findall(r'"([A-Za-z0-9+/=]+)"', payload))), -15))
         names = [c['name'] for c in columns]
@@ -47,14 +47,14 @@ def validate():
     for row in sales:
         if 'Notebooks' in row['Catégorie 1']: assert row['Produit'].startswith('Notebook ')
         if 'Pens' in row['Catégorie 1']: assert row['Produit'].startswith('Pen ')
-    report = ROOT/'Bookstore Insights.Report/definition'
+    report = ROOT/'FolioPulse.Report/definition'
     for path in report.rglob('*.json'):
         json.loads(path.read_text(encoding='utf-8-sig'))
     order = json.loads((report/'pages/pages.json').read_text())['pageOrder']
     assert len(order) == 7
     for page in order:
         assert (report/'pages'/page/'page.json').exists()
-    for path in (ROOT/'Bookstore Insights.SemanticModel/definition').rglob('*.tmdl'):
+    for path in (ROOT/'FolioPulse.SemanticModel/definition').rglob('*.tmdl'):
         text = path.read_text(encoding='utf-8')
         assert 'Sql.Database(' not in text and 'localhost' not in text, path.name
     result = {'status':'passed', 'extractRows':counts, 'embeddedPayloadsMatchCsv':True,

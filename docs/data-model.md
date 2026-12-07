@@ -4,7 +4,7 @@
 
 ## Relationship diagram
 
-This diagram is derived from the existing [TMDL relationship definitions](../Bookstore%20Insights.SemanticModel/definition/relationships.tmdl). It documents the implementation rather than proposing a different schema. Physical identifiers are retained so a reviewer can trace a relationship back to the model.
+This diagram is derived from the existing [TMDL relationship definitions](../FolioPulse.SemanticModel/definition/relationships.tmdl). It documents the implementation rather than proposing a different schema. Physical identifiers are retained so a reviewer can trace a relationship back to the model.
 
 ```mermaid
 erDiagram
@@ -49,7 +49,7 @@ The diagram shows **16 business relationships**. **5 automatic date-support rela
 | `OpenOrders[Code-barres]` | `Collections[CodeBarre]` | many → one | One direction | Yes |
 | `Inventory[Produit/Code-barres]` | `Collections[CodeBarre]` | many → one | One direction | Yes |
 
-The ERD describes cardinality, not filter direction or query-time DAX behavior. The table above exposes bidirectional and inactive relationships explicitly. [Table and measure definitions](../Bookstore%20Insights.SemanticModel/definition/tables) provide the remaining implementation detail.
+The ERD describes cardinality, not filter direction or query-time DAX behavior. The table above exposes bidirectional and inactive relationships explicitly. [Table and measure definitions](../FolioPulse.SemanticModel/definition/tables) provide the remaining implementation detail.
 
 ## Grain, measures and initial checks
 

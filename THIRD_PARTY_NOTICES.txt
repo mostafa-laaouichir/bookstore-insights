@@ -1,4 +1,4 @@
-Bookstore Insights - component notices
+FolioPulse - component notices
 
 Report design, DAX adaptations, landing illustration and synthetic data generator:
 Mostafa Laaouichir.

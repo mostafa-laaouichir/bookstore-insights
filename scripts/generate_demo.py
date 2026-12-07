@@ -1,4 +1,4 @@
-"""Generate the independent Bookstore Insights demo. No business database is read."""
+"""Generate the independent FolioPulse demo. No business database is read."""
 from pathlib import Path
 from datetime import date,timedelta
 import random,json,csv,zlib,base64,hashlib,re,sys,calendar
@@ -97,7 +97,7 @@ def write_project(root,seed=SEED):
     root=Path(root);data=root/'data';data.mkdir(parents=True,exist_ok=True)
     schema=json.loads((data/'schema.json').read_text(encoding='utf-8-sig'))
     demo=generate(seed)
-    model=root/'Bookstore Insights.SemanticModel/definition/tables'
+    model=root/'FolioPulse.SemanticModel/definition/tables'
     for name,rows in demo['tables'].items():
         fields=[c['name'] for c in schema[name]]
         with (data/(name+'.csv')).open('w',newline='',encoding='utf-8') as f:

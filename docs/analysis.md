@@ -1,4 +1,4 @@
-# Bookstore Insights — evidence and decisions
+# FolioPulse — evidence and decisions
 
 [Executive summary](../README.md#executive-summary) · [Gallery](gallery.md) · [Technical methodology](methodology.md) · [Computed evidence](../checks/portfolio-insights.json)
 

@@ -93,8 +93,8 @@ This is a portfolio demonstration with one fixed reporting scenario. It does not
 
 ## Open the project
 
-1. Download and extract the [latest release](https://github.com/mostafa-laaouichir/bookstore-insights/releases/latest).
-2. Keep `Bookstore Insights.pbip` beside its `.Report` and `.SemanticModel` folders.
+1. Download and extract the [latest release](https://github.com/mostafa-laaouichir/foliopulse/releases/latest).
+2. Keep `FolioPulse.pbip` beside its `.Report` and `.SemanticModel` folders.
 3. Open the `.pbip` file in a current version of **Power BI Desktop** with Power BI Project support.
 4. Select **Home > Refresh** to load the embedded demo data. No SQL Server, local source path or credentials are required.
 5. Start on **Welcome** and use **Explore dashboard** or the page tabs. In Desktop authoring mode, native navigation buttons use **Ctrl+click**.
@@ -115,9 +115,9 @@ See the [methodology and data dictionary](methodology.md), [expected demo totals
 ## Project structure
 
 ```text
-Bookstore Insights.pbip              Power BI project entry point
-Bookstore Insights.Report/           Page layouts, bookmarks and visual bindings
-Bookstore Insights.SemanticModel/    TMDL model, DAX and embedded Power Query data
+FolioPulse.pbip              Power BI project entry point
+FolioPulse.Report/           Page layouts, bookmarks and visual bindings
+FolioPulse.SemanticModel/    TMDL model, DAX and embedded Power Query data
 data/                               Synthetic CSV extracts, catalog and schema
 scripts/                            Reproducible generation and validation
 checks/                             Expected totals and model checks
